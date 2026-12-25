@@ -12,38 +12,38 @@
 <link rel="stylesheet" href="biblio/bouton-socle.css">
 <script type="module" src="biblio/pose.js"></script>
 <style>
-.compo-b6de917f { padding: clamp(3.25rem, 7vw, 6rem) 1.25rem; background: #17110e; color: #f6ede4; }
-.compo-b6de917f .rv-grid { max-width: 72rem; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: start; }
-.compo-b6de917f .rv-prep { position: relative; background: #211713; border: 1px solid #483226; border-radius: 1.25rem; padding: clamp(1.25rem, 3vw, 2.25rem); }
-.compo-b6de917f .rv-prep h2 { font-family: var(--titre); font-size: clamp(1.75rem, 3.4vw, 2.5rem); margin: 0 0 0.65rem; line-height: 1.15; color: #fcf5ee; }
-.compo-b6de917f .rv-prep > p { margin: 0 0 1.5rem; color: #d8c4b2; line-height: 1.6; }
-.compo-b6de917f .rv-in { -webkit-appearance: none; appearance: none; position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; border: 0; background: transparent; pointer-events: none; }
-.compo-b6de917f .rv-group { margin-bottom: 1.35rem; }
-.compo-b6de917f .rv-lbl { margin: 0 0 0.55rem; font-weight: 600; color: #f3e4d6; font-size: 0.98rem; }
-.compo-b6de917f .rv-pills { display: flex; flex-wrap: wrap; gap: 0.55rem; }
-.compo-b6de917f .rv-pills label { padding: 0.65rem 1rem; border-radius: 0.75rem; background: #16100d; border: 1px solid #4a3326; color: #ead8c7; cursor: pointer; font-weight: 500; transition: background-color 0.2s ease, border-color 0.2s ease; }
-.compo-b6de917f .rv-pills label:hover { border-color: #cf834f; }
-.compo-b6de917f #cv-2:focus-visible ~ .rv-group label[for="cv-2"], .compo-b6de917f #cv-4:focus-visible ~ .rv-group label[for="cv-4"], .compo-b6de917f #cv-8:focus-visible ~ .rv-group label[for="cv-8"], .compo-b6de917f #sv-midi:focus-visible ~ .rv-group label[for="sv-midi"], .compo-b6de917f #sv-soir:focus-visible ~ .rv-group label[for="sv-soir"], .compo-b6de917f #opt-partage:focus-visible ~ .rv-group label[for="opt-partage"] { outline: 2px solid #f4be91; outline-offset: 3px; }
-.compo-b6de917f #cv-2:checked ~ .rv-group label[for="cv-2"], .compo-b6de917f #cv-4:checked ~ .rv-group label[for="cv-4"], .compo-b6de917f #cv-8:checked ~ .rv-group label[for="cv-8"], .compo-b6de917f #sv-midi:checked ~ .rv-group label[for="sv-midi"], .compo-b6de917f #sv-soir:checked ~ .rv-group label[for="sv-soir"] { background: #c97b47; border-color: #e39a67; color: #19100b; font-weight: 600; }
-.compo-b6de917f .rv-check { display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.85rem 1rem; border-radius: 0.8rem; background: #18110e; border: 1px solid #3f2b20; cursor: pointer; line-height: 1.45; color: #efe0d2; }
-.compo-b6de917f .rv-box { width: 1.25rem; height: 1.25rem; flex-shrink: 0; border-radius: 0.35rem; border: 2px solid #c97b47; margin-top: 0.1rem; position: relative; }
-.compo-b6de917f #opt-partage:checked ~ .rv-group .rv-box { background: #c97b47; }
-.compo-b6de917f .rv-memo { margin-top: 1.5rem; padding: 1.15rem 1.25rem; border-radius: 0.95rem; background: #2c1d16; border-left: 4px solid #e09460; }
-.compo-b6de917f .rv-memo h3 { margin: 0 0 0.5rem; font-size: 1.05rem; color: #ffd4b0; }
-.compo-b6de917f .rv-line { margin: 0 0 0.45rem; font-size: 1.05rem; color: #fff8f1; line-height: 1.5; }
-.compo-b6de917f .rv-sub { margin: 0.35rem 0 0; font-size: 0.94rem; color: #d8c3b0; line-height: 1.5; }
-.compo-b6de917f .m-c2, .compo-b6de917f .m-c4, .compo-b6de917f .m-c8, .compo-b6de917f .m-midi, .compo-b6de917f .m-soir, .compo-b6de917f .m-opt { display: none; }
-.compo-b6de917f #cv-2:checked ~ .rv-memo .m-c2, .compo-b6de917f #cv-4:checked ~ .rv-memo .m-c4, .compo-b6de917f #cv-8:checked ~ .rv-memo .m-c8, .compo-b6de917f #sv-midi:checked ~ .rv-memo .m-midi, .compo-b6de917f #sv-soir:checked ~ .rv-memo .m-soir { display: inline; }
-.compo-b6de917f #opt-partage:checked ~ .rv-memo .m-opt { display: block; color: #f6c49b; font-weight: 500; }
-.compo-b6de917f .rv-card { background: #f3e9dd; color: #20150f; border-radius: 1.25rem; padding: clamp(1.35rem, 3vw, 2.1rem); border: 1px solid #dcc7b0; }
-.compo-b6de917f .rv-card h3 { font-family: var(--titre); font-size: 1.55rem; margin: 0 0 0.55rem; color: #1c110b; }
-.compo-b6de917f .rv-honest { margin: 0 0 1.25rem; font-size: 0.95rem; line-height: 1.55; color: #5a3f2e; }
-.compo-b6de917f .rv-slot { padding: 0.9rem 1rem; border-radius: 0.8rem; background: #fffaf3; border: 1px dashed #b58d6b; margin-bottom: 0.85rem; display: flex; flex-direction: column; gap: 0.2rem; }
-.compo-b6de917f .rv-slot strong { font-size: 0.96rem; color: #23160f; }
-.compo-b6de917f .rv-slot span { font-size: 0.92rem; color: #634634; line-height: 1.45; }
-.compo-b6de917f .rv-card .btn { margin-top: 0.65rem; display: inline-block; }
-@media (min-width: 52rem) { .compo-b6de917f .rv-grid { grid-template-columns: 1.25fr 0.85fr; gap: 2.5rem; } }
-@media (prefers-reduced-motion: reduce) { .compo-b6de917f, .compo-b6de917f *, .compo-b6de917f *::before, .compo-b6de917f *::after { animation: none !important; transition: none !important; } }
+.compo-5b6850e8 { padding: clamp(3.25rem,7vw,6rem) 1.25rem; background: #17110e; color: #f6ede4; }
+.compo-5b6850e8 .rv-grid { max-width: 72rem; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: start; }
+.compo-5b6850e8 .rv-prep { position: relative; background: #211713; border: 1px solid #483226; border-radius: 1.25rem; padding: clamp(1.25rem,3vw,2.25rem); }
+.compo-5b6850e8 .rv-prep h2 { font-family: var(--titre); font-size: clamp(1.75rem,3.4vw,2.5rem); margin: 0 0 .65rem; line-height: 1.15; color: #fcf5ee; }
+.compo-5b6850e8 .rv-prep>p { margin: 0 0 1.5rem; color: #d8c4b2; line-height: 1.6; }
+.compo-5b6850e8 .rv-in { -webkit-appearance: none; appearance: none; position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; border: 0; background: transparent; pointer-events: none; }
+.compo-5b6850e8 .rv-group { margin-bottom: 1.35rem; }
+.compo-5b6850e8 .rv-lbl { margin: 0 0 .55rem; font-weight: 600; color: #f3e4d6; font-size: .98rem; }
+.compo-5b6850e8 .rv-pills { display: flex; flex-wrap: wrap; gap: .55rem; }
+.compo-5b6850e8 .rv-pills label { padding: .65rem 1rem; border-radius: .75rem; background: #16100d; border: 1px solid #4a3326; color: #ead8c7; cursor: pointer; font-weight: 500; transition: background-color .2s ease,border-color .2s ease; }
+.compo-5b6850e8 .rv-pills label:hover { border-color: #cf834f; }
+.compo-5b6850e8 #cv-2:focus-visible~.rv-group label[for="cv-2"], .compo-5b6850e8 #cv-4:focus-visible~.rv-group label[for="cv-4"], .compo-5b6850e8 #cv-8:focus-visible~.rv-group label[for="cv-8"], .compo-5b6850e8 #sv-midi:focus-visible~.rv-group label[for="sv-midi"], .compo-5b6850e8 #sv-soir:focus-visible~.rv-group label[for="sv-soir"], .compo-5b6850e8 #opt-partage:focus-visible~.rv-group label[for="opt-partage"] { outline: 2px solid #f4be91; outline-offset: 3px; }
+.compo-5b6850e8 #cv-2:checked~.rv-group label[for="cv-2"], .compo-5b6850e8 #cv-4:checked~.rv-group label[for="cv-4"], .compo-5b6850e8 #cv-8:checked~.rv-group label[for="cv-8"], .compo-5b6850e8 #sv-midi:checked~.rv-group label[for="sv-midi"], .compo-5b6850e8 #sv-soir:checked~.rv-group label[for="sv-soir"] { background: #c97b47; border-color: #e39a67; color: #19100b; font-weight: 600; }
+.compo-5b6850e8 .rv-check { display: flex; align-items: flex-start; gap: .75rem; padding: .85rem 1rem; border-radius: .8rem; background: #18110e; border: 1px solid #3f2b20; cursor: pointer; line-height: 1.45; color: #efe0d2; }
+.compo-5b6850e8 .rv-box { width: 1.25rem; height: 1.25rem; flex-shrink: 0; border-radius: .35rem; border: 2px solid #c97b47; margin-top: .1rem; position: relative; }
+.compo-5b6850e8 #opt-partage:checked~.rv-group .rv-box { background: #c97b47; }
+.compo-5b6850e8 .rv-memo { margin-top: 1.5rem; padding: 1.15rem 1.25rem; border-radius: .95rem; background: #2c1d16; border-left: 4px solid #e09460; }
+.compo-5b6850e8 .rv-memo h3 { margin: 0 0 .5rem; font-size: 1.05rem; color: #ffd4b0; }
+.compo-5b6850e8 .rv-line { margin: 0 0 .45rem; font-size: 1.05rem; color: #fff8f1; line-height: 1.5; }
+.compo-5b6850e8 .rv-sub { margin: .35rem 0 0; font-size: .94rem; color: #d8c3b0; line-height: 1.5; }
+.compo-5b6850e8 .m-c2, .compo-5b6850e8 .m-c4, .compo-5b6850e8 .m-c8, .compo-5b6850e8 .m-midi, .compo-5b6850e8 .m-soir, .compo-5b6850e8 .m-opt { display: none; }
+.compo-5b6850e8 #cv-2:checked~.rv-memo .m-c2, .compo-5b6850e8 #cv-4:checked~.rv-memo .m-c4, .compo-5b6850e8 #cv-8:checked~.rv-memo .m-c8, .compo-5b6850e8 #sv-midi:checked~.rv-memo .m-midi, .compo-5b6850e8 #sv-soir:checked~.rv-memo .m-soir { display: inline; }
+.compo-5b6850e8 #opt-partage:checked~.rv-memo .m-opt { display: block; color: #f6c49b; font-weight: 500; }
+.compo-5b6850e8 .rv-card { background: #f3e9dd; color: #20150f; border-radius: 1.25rem; padding: clamp(1.35rem,3vw,2.1rem); border: 1px solid #dcc7b0; }
+.compo-5b6850e8 .rv-card h3 { font-family: var(--titre); font-size: 1.55rem; margin: 0 0 .55rem; color: #1c110b; }
+.compo-5b6850e8 .rv-card .rv-honest, .compo-5b6850e8 .rv-honest { margin: 0 0 1.25rem; font-size: .95rem; line-height: 1.55; color: #2b1b12 !important; opacity: 1 !important; }
+.compo-5b6850e8 .rv-slot { padding: .9rem 1rem; border-radius: .8rem; background: #fffaf3; border: 1px dashed #b58d6b; margin-bottom: .85rem; display: flex; flex-direction: column; gap: .2rem; }
+.compo-5b6850e8 .rv-slot strong { font-size: .96rem; color: #23160f !important; }
+.compo-5b6850e8 .rv-slot span { font-size: .92rem; color: #3d281c !important; line-height: 1.45; }
+.compo-5b6850e8 .rv-card .btn { margin-top: .65rem; display: inline-block; }
+@media (min-width:52rem) { .compo-5b6850e8 .rv-grid { grid-template-columns: 1.25fr .85fr; gap: 2.5rem; } }
+@media (prefers-reduced-motion: reduce) { .compo-5b6850e8, .compo-5b6850e8 *, .compo-5b6850e8 *::before, .compo-5b6850e8 *::after { animation: none !important; transition: none !important; } }
 .compo-6057c3ba { padding: clamp(3.25rem, 6vw, 5.5rem) 1.25rem; background: #efe4d6; color: #20150f; }
 .compo-6057c3ba .vg-wrap { max-width: 70rem; margin: 0 auto; }
 .compo-6057c3ba .vg-intro { max-width: 38rem; margin-bottom: 2rem; }
@@ -75,7 +75,7 @@
 <main>
 <section class="wrap page-head avec-photo"><div><h1>Retenir votre table par téléphone</h1><p class="lede">Un échange direct avec la salle reste la façon la plus sûre de préparer votre repas à Gentilly. Cette maquette rassemble vos repères sans inventer de coordonnées.</p></div><figure><img src="images/verres-soir.svg" alt="Verres soir" width="870" height="1280"></figure></section>
 
-<section class="compo compo-b6de917f" id="preparer-appel">
+<section class="compo compo-5b6850e8" id="preparer-appel">
 <div class="rv-grid"><div class="rv-prep"><h2>Préparez votre appel en trois choix</h2><p>Cochez vos repères ci-dessous pour avoir sous les yeux tout ce qu'il est utile d'annoncer au téléphone.</p><input class="rv-in" type="radio" name="convives" id="cv-2" checked=""><input class="rv-in" type="radio" name="convives" id="cv-4"><input class="rv-in" type="radio" name="convives" id="cv-8"><input class="rv-in" type="radio" name="service" id="sv-midi" checked=""><input class="rv-in" type="radio" name="service" id="sv-soir"><input class="rv-in" type="checkbox" id="opt-partage"><div class="rv-group"><p class="rv-lbl">Combien serez-vous à table ?</p><div class="rv-pills"><label for="cv-2">2 convives</label><label for="cv-4">3 à 5 convives</label><label for="cv-8">6 convives et plus</label></div></div><div class="rv-group"><p class="rv-lbl">À quel service souhaitez-vous venir ?</p><div class="rv-pills"><label for="sv-midi">Déjeuner</label><label for="sv-soir">Dîner</label></div></div><div class="rv-group"><label class="rv-check" for="opt-partage"><span class="rv-box" aria-hidden="true"></span><span>Nous aimerions demander un plat mijoté ou une grillade à partager au centre</span></label></div><div class="rv-memo" aria-live="polite"><h3>Votre mémo prêt à dire au téléphone</h3><p class="rv-line"><strong class="m-c2">Table pour 2 personnes</strong><strong class="m-c4">Tablée de 3 à 5 personnes</strong><strong class="m-c8">Grande tablée de 6 personnes ou plus</strong><span> — </span><span class="m-midi">pour un déjeuner à Gentilly</span><span class="m-soir">pour un dîner à Gentilly</span>.</p><p class="rv-sub m-opt">À mentionner : envie d'un plat portugais à partager au milieu de la table.</p><p class="rv-sub">Pensez aussi à vérifier l'heure d'arrivée souhaitée et l'accès poussette ou chaise enfant si besoin.</p></div></div><h3>Coordonnées officielles à brancher</h3><p class="rv-honest">Maquette non officielle : aucun numéro, horaire ou numéro de rue fictif n'est affiché ici.</p><div class="rv-slot"><strong>Téléphone de réservation</strong><span>Emplacement prêt pour le numéro officiel du Lieutades</span></div><div class="rv-slot"><strong>Adresse à Gentilly (94250)</strong><span>Rue exacte et accès transports à renseigner par le restaurant</span></div><div class="rv-slot"><strong>Jours et horaires de service</strong><span>Créneaux officiels du midi et du soir à confirmer</span></div><a class="btn" href="cuisine-table.html">Revoir les spécialités avant d'appeler</a></div>
 </section>
 

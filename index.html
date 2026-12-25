@@ -12,44 +12,45 @@
 <link rel="stylesheet" href="biblio/bouton-socle.css">
 <script type="module" src="biblio/pose.js"></script>
 <style>
-.compo-5bd211f4 { background: radial-gradient(circle at 76% 62%,rgba(217,114,54,.2),transparent 40%),linear-gradient(180deg,#030202 0%,#060403 7rem,#17110e 42%,#1e1612 100%); color: #f6ede4; padding: 1.35rem 1.25rem 2.5rem; overflow: hidden; border-bottom: 1px solid rgba(227,154,103,.22); }
-.compo-5bd211f4 .sc1-wrap { max-width: 76rem; margin: 0 auto; display: grid; grid-template-columns: minmax(0,1fr); align-items: center; gap: .85rem; }
-.compo-5bd211f4 .sc1-texte, .compo-5bd211f4 .sc1-actions { display: contents; }
-.compo-5bd211f4 .sc1-identite { grid-row: 1; display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; min-width: 0; height: auto; background: #100b08; color: #fff1e4; padding: .65rem .8rem; text-align: left; font-family: var(--corps); }
-.compo-5bd211f4 .sc1-identite>span { display: block; position: static; color: #ffd8b8; font-size: .96rem; line-height: 1.45; letter-spacing: .025em; white-space: normal; }
-.compo-5bd211f4 .sc1-identite>p { display: block; position: static; color: #fff1e4; margin: 0; font-size: .9rem; line-height: 1.5; max-width: 48ch; white-space: normal; overflow-wrap: break-word; }
-.compo-5bd211f4 h1 { grid-row: 2; font-family: var(--titre); font-size: clamp(2.15rem,8.8vw,3rem); line-height: 1.04; margin: 0; color: #fbf4ec; max-width: 18ch; }
-.compo-5bd211f4 .sc1-intro { grid-row: 3; font-size: 1rem; line-height: 1.45; color: #dfd0c3; max-width: 42ch; margin: 0; }
-.compo-5bd211f4 .sc1-actions .btn { grid-row: 4; justify-self: start; }
-.compo-5bd211f4 .sc1-lien { grid-row: 6; justify-self: start; color: #f3c39d; text-decoration: underline; text-underline-offset: .28em; font-weight: 500; padding: .5rem 0; }
-.compo-5bd211f4 .sc1-lien:hover, .compo-5bd211f4 .sc1-lien:focus-visible { color: #fff; }
-.compo-5bd211f4 .sc1-reperes { grid-row: 7; list-style: none; padding: 1rem 0 0; margin: 0; border-top: 1px solid rgba(227,154,103,.24); display: grid; gap: 1rem 1.5rem; }
-.compo-5bd211f4 .sc1-reperes li { display: flex; flex-direction: column; gap: .25rem; }
-.compo-5bd211f4 .sc1-reperes strong { color: #f5c199; font-size: .98rem; }
-.compo-5bd211f4 .sc1-reperes span { color: #d5c4b6; font-size: .9rem; line-height: 1.45; }
-.compo-5bd211f4 .sc1-cuivre { grid-row: 5; position: relative; width: min(100%,33rem); margin: .85rem auto 0; display: flex; flex-direction: column; align-items: center; }
-.compo-5bd211f4 .sc1-dome { width: 100%; height: auto; display: block; filter: drop-shadow(0 14px 26px rgba(0,0,0,.55)); position: relative; z-index: 2; }
-.compo-5bd211f4 .sc1-dome-haut { transform: translateY(-.35rem) rotate(-2deg); transform-origin: 12% 100%; }
-.compo-5bd211f4 .sc1-dome-bas { transform: translateY(.25rem); }
-.compo-5bd211f4 .sc1-foyer { position: relative; width: 90%; aspect-ratio: 16/10; margin: -1.1rem 0; border-radius: 1.25rem; overflow: hidden; box-shadow: 0 0 48px rgba(217,110,48,.35); border: 1px solid rgba(240,176,125,.4); z-index: 1; }
-.compo-5bd211f4 .sc1-foyer img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.compo-5bd211f4 .sc1-lueur { position: absolute; inset: 0; background: linear-gradient(180deg,rgba(21,16,14,.28) 0%,transparent 40%,rgba(217,108,44,.24) 100%); pointer-events: none; }
-@keyframes compo-5bd211f4-sc1OuvertureHaut { from { transform: translateY(2.1rem) rotate(0deg); } to { transform: translateY(-.85rem) rotate(-4deg); } }
-@keyframes compo-5bd211f4-sc1FoyerEclat { from { transform: scale(.94); opacity: .82; } to { transform: scale(1.03); opacity: 1; } }
-@media (prefers-reduced-motion:no-preference) { .compo-5bd211f4 .sc1-dome-haut { animation: compo-5bd211f4-sc1OuvertureHaut 1.3s cubic-bezier(.22,1,.36,1) both; }
-.compo-5bd211f4 .sc1-foyer img { animation: compo-5bd211f4-sc1FoyerEclat 1.4s cubic-bezier(.22,1,.36,1) both; }
-@supports (animation-timeline:scroll()) { .compo-5bd211f4 .sc1-dome-haut { animation: compo-5bd211f4-sc1OuvertureHaut linear both; animation-timeline: scroll(root block); animation-range: 0px 280px; } } }
-@media (min-width:52rem) { .compo-5bd211f4 { padding: clamp(3.5rem,7vw,6.5rem) clamp(1.25rem,4vw,3.5rem); }
-.compo-5bd211f4 .sc1-wrap { grid-template-columns: 1.08fr .92fr; gap: clamp(2.25rem,5vw,4rem); }
-.compo-5bd211f4 .sc1-texte { display: block; grid-column: 1; grid-row: 1; }
-.compo-5bd211f4 .sc1-identite { margin-bottom: .85rem; }
-.compo-5bd211f4 h1 { font-size: clamp(2.35rem,5.4vw,4.5rem); max-width: 13ch; margin: 0 0 1.15rem; }
-.compo-5bd211f4 .sc1-intro { font-size: clamp(1.05rem,1.35vw,1.24rem); line-height: 1.6; margin: 0 0 1.85rem; }
-.compo-5bd211f4 .sc1-actions { display: flex; flex-wrap: wrap; gap: 1rem 1.35rem; align-items: center; margin-bottom: 2.2rem; }
-.compo-5bd211f4 .sc1-reperes { grid-template-columns: repeat(auto-fit,minmax(11rem,1fr)); padding-top: 1.25rem; }
-.compo-5bd211f4 .sc1-cuivre { grid-column: 2; grid-row: 1; margin: 0 auto; } }
-@media (prefers-reduced-motion: reduce) { .compo-5bd211f4, .compo-5bd211f4 *, .compo-5bd211f4 *::before, .compo-5bd211f4 *::after { animation: none !important; transition: none !important; } }
-@supports not (animation-timeline: view()) { .compo-5bd211f4, .compo-5bd211f4 *, .compo-5bd211f4 *::before, .compo-5bd211f4 *::after { animation: none !important; transition: none !important; } }
+.compo-98864e98 { background: radial-gradient(circle at 76% 62%,rgba(217,114,54,.2),transparent 40%),linear-gradient(180deg,#030202 0%,#060403 7rem,#17110e 42%,#1e1612 100%); color: #f6ede4; padding: 1.35rem 1.25rem 2.5rem; overflow: hidden; border-bottom: 1px solid rgba(227,154,103,.22); }
+.compo-98864e98 .sc1-wrap { max-width: 76rem; margin: 0 auto; display: grid; grid-template-columns: minmax(0,1fr); align-items: center; gap: .85rem; }
+.compo-98864e98 .sc1-texte, .compo-98864e98 .sc1-actions { display: contents; }
+.compo-98864e98 .sc1-identite { grid-row: 1; display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; min-width: 0; height: auto; background: #100b08; color: #fff1e4; padding: .65rem .8rem; text-align: left; font-family: var(--corps); }
+.compo-98864e98 .sc1-identite>span { display: block; position: static; font-size: .96rem; line-height: 1.45; letter-spacing: .025em; white-space: normal; }
+.compo-98864e98 .sc1-identite>span, .compo-98864e98 .enseigne>span { color: #fff4e8!important; background-color: #100b08!important; opacity: 1!important; mix-blend-mode: normal; }
+.compo-98864e98 .sc1-identite>p { display: block; position: static; color: #fff1e4; margin: 0; font-size: .9rem; line-height: 1.5; max-width: 48ch; white-space: normal; overflow-wrap: break-word; }
+.compo-98864e98 h1 { grid-row: 2; font-family: var(--titre); font-size: clamp(2.15rem,8.8vw,3rem); line-height: 1.04; margin: 0; color: #fbf4ec; max-width: 18ch; }
+.compo-98864e98 .sc1-intro { grid-row: 3; font-size: 1rem; line-height: 1.45; color: #dfd0c3; max-width: 42ch; margin: 0; }
+.compo-98864e98 .sc1-actions .btn { grid-row: 4; justify-self: start; }
+.compo-98864e98 .sc1-lien { grid-row: 6; justify-self: start; color: #f3c39d; text-decoration: underline; text-underline-offset: .28em; font-weight: 500; padding: .5rem 0; }
+.compo-98864e98 .sc1-lien:hover, .compo-98864e98 .sc1-lien:focus-visible { color: #fff; }
+.compo-98864e98 .sc1-reperes { grid-row: 7; list-style: none; padding: 1rem 0 0; margin: 0; border-top: 1px solid rgba(227,154,103,.24); display: grid; gap: 1rem 1.5rem; }
+.compo-98864e98 .sc1-reperes li { display: flex; flex-direction: column; gap: .25rem; }
+.compo-98864e98 .sc1-reperes strong { color: #f5c199; font-size: .98rem; }
+.compo-98864e98 .sc1-reperes span { color: #d5c4b6; font-size: .9rem; line-height: 1.45; }
+.compo-98864e98 .sc1-cuivre { grid-row: 5; position: relative; width: min(100%,33rem); margin: .85rem auto 0; display: flex; flex-direction: column; align-items: center; }
+.compo-98864e98 .sc1-dome { width: 100%; height: auto; display: block; filter: drop-shadow(0 14px 26px rgba(0,0,0,.55)); position: relative; z-index: 2; }
+.compo-98864e98 .sc1-dome-haut { transform: translateY(-.35rem) rotate(-2deg); transform-origin: 12% 100%; }
+.compo-98864e98 .sc1-dome-bas { transform: translateY(.25rem); }
+.compo-98864e98 .sc1-foyer { position: relative; width: 90%; aspect-ratio: 16/10; margin: -1.1rem 0; border-radius: 1.25rem; overflow: hidden; box-shadow: 0 0 48px rgba(217,110,48,.35); border: 1px solid rgba(240,176,125,.4); z-index: 1; }
+.compo-98864e98 .sc1-foyer img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.compo-98864e98 .sc1-lueur { position: absolute; inset: 0; background: linear-gradient(180deg,rgba(21,16,14,.28) 0%,transparent 40%,rgba(217,108,44,.24) 100%); pointer-events: none; }
+@keyframes compo-98864e98-sc1OuvertureHaut { from { transform: translateY(2.1rem) rotate(0deg); } to { transform: translateY(-.85rem) rotate(-4deg); } }
+@keyframes compo-98864e98-sc1FoyerEclat { from { transform: scale(.94); opacity: .82; } to { transform: scale(1.03); opacity: 1; } }
+@media (prefers-reduced-motion:no-preference) { .compo-98864e98 .sc1-dome-haut { animation: compo-98864e98-sc1OuvertureHaut 1.3s cubic-bezier(.22,1,.36,1) both; }
+.compo-98864e98 .sc1-foyer img { animation: compo-98864e98-sc1FoyerEclat 1.4s cubic-bezier(.22,1,.36,1) both; }
+@supports (animation-timeline:scroll()) { .compo-98864e98 .sc1-dome-haut { animation: compo-98864e98-sc1OuvertureHaut linear both; animation-timeline: scroll(root block); animation-range: 0px 280px; } } }
+@media (min-width:52rem) { .compo-98864e98 { padding: clamp(3.5rem,7vw,6.5rem) clamp(1.25rem,4vw,3.5rem); }
+.compo-98864e98 .sc1-wrap { grid-template-columns: 1.08fr .92fr; gap: clamp(2.25rem,5vw,4rem); }
+.compo-98864e98 .sc1-texte { display: block; grid-column: 1; grid-row: 1; }
+.compo-98864e98 .sc1-identite { margin-bottom: .85rem; }
+.compo-98864e98 h1 { font-size: clamp(2.35rem,5.4vw,4.5rem); max-width: 13ch; margin: 0 0 1.15rem; }
+.compo-98864e98 .sc1-intro { font-size: clamp(1.05rem,1.35vw,1.24rem); line-height: 1.6; margin: 0 0 1.85rem; }
+.compo-98864e98 .sc1-actions { display: flex; flex-wrap: wrap; gap: 1rem 1.35rem; align-items: center; margin-bottom: 2.2rem; }
+.compo-98864e98 .sc1-reperes { grid-template-columns: repeat(auto-fit,minmax(11rem,1fr)); padding-top: 1.25rem; }
+.compo-98864e98 .sc1-cuivre { grid-column: 2; grid-row: 1; margin: 0 auto; } }
+@media (prefers-reduced-motion: reduce) { .compo-98864e98, .compo-98864e98 *, .compo-98864e98 *::before, .compo-98864e98 *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-98864e98, .compo-98864e98 *, .compo-98864e98 *::before, .compo-98864e98 *::after { animation: none !important; transition: none !important; } }
 .compo-03e64f3c { background: linear-gradient(155deg, #271a14 0%, #1c130f 100%); color: #f5ebe0; padding: clamp(3.5rem, 7vw, 6rem) clamp(1.25rem, 4vw, 3.5rem); border-top: 1px solid rgba(217, 130, 76, 0.2); border-bottom: 1px solid rgba(217, 130, 76, 0.2); }
 .compo-03e64f3c .sc2-grille { max-width: 74rem; margin: 0 auto; display: grid; gap: 2rem; }
 .compo-03e64f3c .sc2-tranche { display: flex; align-items: center; }
@@ -105,7 +106,7 @@
 </div>
 </header>
 <main>
-<section class="compo compo-5bd211f4" id="ouverture">
+<section class="compo compo-98864e98" id="ouverture">
 <div class="sc1-wrap"><div class="sc1-texte"><div class="sc1-identite"><span>Gentilly · Table portugaise</span><p>Maquette non officielle · Suggestions de cuisine portugaise</p></div><h1>Le cuivre s'ouvre sur la braise</h1><p class="sc1-intro">Sardines grillées et mijotés en cataplana inspirent cette découverte de la cuisine portugaise.</p><div class="sc1-actions"><a class="btn" href="reserver.html">Préparer mon appel</a><a class="sc1-lien" href="cuisine-table.html">Explorer la table portugaise</a></div><ul class="sc1-reperes"><li><strong>La braise</strong><span>Une cuisson vive pour dorer la peau du poisson.</span></li><li><strong>La cataplana</strong><span>Un récipient en cuivre qui retient la vapeur.</span></li></ul></div><div class="sc1-cuivre" role="img" aria-label="Une cataplana en cuivre s&#x27;ouvre sur une scène de grillade au bord de la mer"><svg class="sc1-dome sc1-dome-haut" viewBox="0 0 520 170" role="presentation" focusable="false"><defs><linearGradient id="cuivreHaut" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#8c3b19"></stop><stop offset="45%" stop-color="#d9824c"></stop><stop offset="78%" stop-color="#f0b07d"></stop><stop offset="100%" stop-color="#6e2b10"></stop></linearGradient></defs><path d="M215 24 C215 10, 305 10, 305 24 L315 36 L205 36 Z" fill="none" stroke="#e39a67" stroke-width="7" stroke-linecap="round"></path><path d="M44 156 C62 66, 152 34, 260 34 C368 34, 458 66, 476 156 Z" fill="url(#cuivreHaut)"></path><path d="M28 156 L492 156" stroke="#f4be91" stroke-width="8" stroke-linecap="round"></path><circle cx="130" cy="118" r="4" fill="#5a200b" opacity="0.55"></circle><circle cx="260" cy="88" r="4" fill="#5a200b" opacity="0.45"></circle><circle cx="390" cy="118" r="4" fill="#5a200b" opacity="0.55"></circle></svg><figure class="sc1-foyer"><img src="images/grillade-feu.svg" alt="Un homme fait griller des sardines face au port au coucher du soleil" width="1280" height="698"><span class="sc1-lueur" aria-hidden="true"></span></figure><svg class="sc1-dome sc1-dome-bas" viewBox="0 0 520 130" role="presentation" focusable="false"><defs><linearGradient id="cuivreBas" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6e2b10"></stop><stop offset="50%" stop-color="#c96e3a"></stop><stop offset="100%" stop-color="#4e1c09"></stop></linearGradient></defs><path d="M10 26 C10 10, 38 10, 46 26" fill="none" stroke="#d9824c" stroke-width="7" stroke-linecap="round"></path><path d="M474 26 C482 10, 510 10, 510 26" fill="none" stroke="#d9824c" stroke-width="7" stroke-linecap="round"></path><path d="M28 16 L492 16" stroke="#f0b07d" stroke-width="7" stroke-linecap="round"></path><path d="M44 18 L476 18 C456 96, 368 118, 260 118 C152 118, 64 96, 44 18 Z" fill="url(#cuivreBas)"></path></svg></div></div>
 </section>
 

@@ -56,42 +56,42 @@
     {
      "type": "scene",
      "ancre": "ouverture",
-     "html": "<div class=\"sc1-wrap\"><div class=\"sc1-texte\"><p class=\"sc1-lieu\">Gentilly · Table portugaise</p><h1>Le cuivre s'ouvre sur la braise</h1><p class=\"sc1-intro\">À Gentilly, Le Lieutades rassemble autour du feu de charbon et des plats en cuivre posés fumants au centre.</p><div class=\"sc1-actions\"><a class=\"btn\" href=\"reserver.html\">Réserver une table</a><a class=\"sc1-lien\" href=\"cuisine-table.html\">Explorer la table portugaise</a></div><ul class=\"sc1-reperes\"><li><strong>Cuisson vive</strong><span>Poissons et pièces saisis sur la grille ardente</span></li><li><strong>Service au centre</strong><span>Couvercle de cuivre levé devant les convives</span></li></ul></div><div class=\"sc1-cuivre\" aria-label=\"Cataplana en cuivre ouverte sur le gril\"><svg class=\"sc1-dome sc1-dome-haut\" viewBox=\"0 0 520 170\" role=\"presentation\" focusable=\"false\"><defs><linearGradient id=\"cuivreHaut\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#8c3b19\"/><stop offset=\"45%\" stop-color=\"#d9824c\"/><stop offset=\"78%\" stop-color=\"#f0b07d\"/><stop offset=\"100%\" stop-color=\"#6e2b10\"/></linearGradient></defs><path d=\"M215 24 C215 10, 305 10, 305 24 L315 36 L205 36 Z\" fill=\"none\" stroke=\"#e39a67\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M44 156 C62 66, 152 34, 260 34 C368 34, 458 66, 476 156 Z\" fill=\"url(#cuivreHaut)\"/><path d=\"M28 156 L492 156\" stroke=\"#f4be91\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"118\" r=\"4\" fill=\"#5a200b\" opacity=\"0.55\"/><circle cx=\"260\" cy=\"88\" r=\"4\" fill=\"#5a200b\" opacity=\"0.45\"/><circle cx=\"390\" cy=\"118\" r=\"4\" fill=\"#5a200b\" opacity=\"0.55\"/></svg><figure class=\"sc1-foyer\"><img data-photo=\"grillade-feu\" alt=\"Poissons grillés au charbon de bois avec fumée légère et citron\"><span class=\"sc1-lueur\" aria-hidden=\"true\"></span></figure><svg class=\"sc1-dome sc1-dome-bas\" viewBox=\"0 0 520 130\" role=\"presentation\" focusable=\"false\"><defs><linearGradient id=\"cuivreBas\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#6e2b10\"/><stop offset=\"50%\" stop-color=\"#c96e3a\"/><stop offset=\"100%\" stop-color=\"#4e1c09\"/></linearGradient></defs><path d=\"M10 26 C10 10, 38 10, 46 26\" fill=\"none\" stroke=\"#d9824c\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M474 26 C482 10, 510 10, 510 26\" fill=\"none\" stroke=\"#d9824c\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M28 16 L492 16\" stroke=\"#f0b07d\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M44 18 L476 18 C456 96, 368 118, 260 118 C152 118, 64 96, 44 18 Z\" fill=\"url(#cuivreBas)\"/></svg></div></div>",
-     "css": "&{background:radial-gradient(circle at 76% 62%,rgba(217,114,54,.2),transparent 40%),linear-gradient(180deg,#030202 0%,#060403 7rem,#17110e 42%,#1e1612 100%);color:#f6ede4;padding:clamp(3.5rem,7vw,6.5rem) clamp(1.25rem,4vw,3.5rem);overflow:hidden;border-bottom:1px solid rgba(227,154,103,.22)}& .sc1-wrap{max-width:76rem;margin:0 auto;display:grid;gap:clamp(2.25rem,5vw,4rem);align-items:center}& .sc1-lieu{font-size:.95rem;letter-spacing:.04em;color:#e7a474;margin:0 0 .85rem}& h1{font-family:var(--titre);font-size:clamp(2.35rem,5.4vw,4.5rem);line-height:1.04;margin:0 0 1.15rem;color:#fbf4ec;max-width:13ch}& .sc1-intro{font-size:clamp(1.05rem,1.35vw,1.24rem);line-height:1.6;color:#dfd0c3;max-width:42ch;margin:0 0 1.85rem}& .sc1-actions{display:flex;flex-wrap:wrap;gap:1rem 1.35rem;align-items:center;margin-bottom:2.2rem}& .sc1-lien{color:#f3c39d;text-decoration:underline;text-underline-offset:.28em;font-weight:500;padding:.5rem 0}& .sc1-lien:hover,& .sc1-lien:focus-visible{color:#fff}& .sc1-reperes{list-style:none;padding:1.25rem 0 0;margin:0;border-top:1px solid rgba(227,154,103,.24);display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem 1.5rem}& .sc1-reperes li{display:flex;flex-direction:column;gap:.25rem}& .sc1-reperes strong{color:#f5c199;font-size:.98rem}& .sc1-reperes span{color:#d5c4b6;font-size:.9rem;line-height:1.45}& .sc1-cuivre{position:relative;width:min(100%,33rem);margin:0 auto;display:flex;flex-direction:column;align-items:center}& .sc1-dome{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 26px rgba(0,0,0,.55));position:relative;z-index:2}& .sc1-dome-haut{transform:translateY(-.35rem) rotate(-2deg);transform-origin:12% 100%}& .sc1-dome-bas{transform:translateY(.25rem)}& .sc1-foyer{position:relative;width:90%;aspect-ratio:16/10;margin:-1.1rem 0;border-radius:1.25rem;overflow:hidden;box-shadow:0 0 48px rgba(217,110,48,.35);border:1px solid rgba(240,176,125,.4);z-index:1}& .sc1-foyer img{width:100%;height:100%;object-fit:cover;display:block}& .sc1-lueur{position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,16,14,.28) 0%,transparent 40%,rgba(217,108,44,.24) 100%);pointer-events:none}@keyframes sc1OuvertureHaut{from{transform:translateY(2.1rem) rotate(0deg)}to{transform:translateY(-.85rem) rotate(-4deg)}}@keyframes sc1FoyerEclat{from{transform:scale(.94);opacity:.82}to{transform:scale(1.03);opacity:1}}@media (prefers-reduced-motion:no-preference){& .sc1-dome-haut{animation:sc1OuvertureHaut 1.3s cubic-bezier(.22,1,.36,1) both}& .sc1-foyer img{animation:sc1FoyerEclat 1.4s cubic-bezier(.22,1,.36,1) both}@supports (animation-timeline:view()){& .sc1-dome-haut{animation:sc1OuvertureHaut linear both;animation-timeline:view();animation-range:exit -15% exit 75%}}}@media (min-width:52rem){& .sc1-wrap{grid-template-columns:1.08fr .92fr}}"
+     "html": "<div class=\"sc1-wrap\"><div class=\"sc1-texte\"><div class=\"enseigne\"><span>Gentilly · Table portugaise</span><p>Maquette non officielle · Suggestions de cuisine portugaise</p></div><h1>Le cuivre s'ouvre sur la braise</h1><p class=\"sc1-intro\">Sardines grillées et mijotés en cataplana inspirent cette découverte de la cuisine portugaise.</p><div class=\"sc1-actions\"><a class=\"btn\" href=\"reserver.html\">Préparer mon appel</a><a class=\"sc1-lien\" href=\"cuisine-table.html\">Explorer la table portugaise</a></div><ul class=\"sc1-reperes\"><li><strong>La braise</strong><span>Une cuisson vive pour dorer la peau du poisson.</span></li><li><strong>La cataplana</strong><span>Un récipient en cuivre qui retient la vapeur.</span></li></ul></div><div class=\"sc1-cuivre\" role=\"img\" aria-label=\"Une cataplana en cuivre s'ouvre sur une scène de grillade au bord de la mer\"><svg class=\"sc1-dome sc1-dome-haut\" viewBox=\"0 0 520 170\" role=\"presentation\" focusable=\"false\"><defs><linearGradient id=\"cuivreHaut\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#8c3b19\"/><stop offset=\"45%\" stop-color=\"#d9824c\"/><stop offset=\"78%\" stop-color=\"#f0b07d\"/><stop offset=\"100%\" stop-color=\"#6e2b10\"/></linearGradient></defs><path d=\"M215 24 C215 10, 305 10, 305 24 L315 36 L205 36 Z\" fill=\"none\" stroke=\"#e39a67\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M44 156 C62 66, 152 34, 260 34 C368 34, 458 66, 476 156 Z\" fill=\"url(#cuivreHaut)\"/><path d=\"M28 156 L492 156\" stroke=\"#f4be91\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"118\" r=\"4\" fill=\"#5a200b\" opacity=\"0.55\"/><circle cx=\"260\" cy=\"88\" r=\"4\" fill=\"#5a200b\" opacity=\"0.45\"/><circle cx=\"390\" cy=\"118\" r=\"4\" fill=\"#5a200b\" opacity=\"0.55\"/></svg><figure class=\"sc1-foyer\"><img data-photo=\"grillade-feu\" alt=\"Un homme fait griller des sardines face au port au coucher du soleil\"><span class=\"sc1-lueur\" aria-hidden=\"true\"></span></figure><svg class=\"sc1-dome sc1-dome-bas\" viewBox=\"0 0 520 130\" role=\"presentation\" focusable=\"false\"><defs><linearGradient id=\"cuivreBas\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#6e2b10\"/><stop offset=\"50%\" stop-color=\"#c96e3a\"/><stop offset=\"100%\" stop-color=\"#4e1c09\"/></linearGradient></defs><path d=\"M10 26 C10 10, 38 10, 46 26\" fill=\"none\" stroke=\"#d9824c\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M474 26 C482 10, 510 10, 510 26\" fill=\"none\" stroke=\"#d9824c\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M28 16 L492 16\" stroke=\"#f0b07d\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M44 18 L476 18 C456 96, 368 118, 260 118 C152 118, 64 96, 44 18 Z\" fill=\"url(#cuivreBas)\"/></svg></div></div>",
+     "css": "&{background:radial-gradient(circle at 76% 62%,rgba(217,114,54,.2),transparent 40%),linear-gradient(180deg,#030202 0%,#060403 7rem,#17110e 42%,#1e1612 100%);color:#f6ede4;padding:1.35rem 1.25rem 2.5rem;overflow:hidden;border-bottom:1px solid rgba(227,154,103,.22)}& .sc1-wrap{max-width:76rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:.85rem}& .sc1-texte,& .sc1-actions{display:contents}& .enseigne{grid-row:1;display:grid;gap:.3rem}& .enseigne>span{color:#F4D2B6!important;opacity:1!important;font-size:.96rem;letter-spacing:.025em}& .enseigne p{color:#fff1e4;margin:0;font-size:.9rem;line-height:1.4;max-width:48ch}& h1{grid-row:2;font-family:var(--titre);font-size:clamp(2.15rem,8.8vw,3rem);line-height:1.04;margin:0;color:#fbf4ec;max-width:18ch}& .sc1-intro{grid-row:3;font-size:1rem;line-height:1.45;color:#dfd0c3;max-width:42ch;margin:0}& .sc1-actions .btn{grid-row:4;justify-self:start}& .sc1-lien{grid-row:6;justify-self:start;color:#f3c39d;text-decoration:underline;text-underline-offset:.28em;font-weight:500;padding:.5rem 0}& .sc1-lien:hover,& .sc1-lien:focus-visible{color:#fff}& .sc1-reperes{grid-row:7;list-style:none;padding:1rem 0 0;margin:0;border-top:1px solid rgba(227,154,103,.24);display:grid;gap:1rem 1.5rem}& .sc1-reperes li{display:flex;flex-direction:column;gap:.25rem}& .sc1-reperes strong{color:#f5c199;font-size:.98rem}& .sc1-reperes span{color:#d5c4b6;font-size:.9rem;line-height:1.45}& .sc1-cuivre{grid-row:5;position:relative;width:min(100%,33rem);margin:.85rem auto 0;display:flex;flex-direction:column;align-items:center}& .sc1-dome{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 26px rgba(0,0,0,.55));position:relative;z-index:2}& .sc1-dome-haut{transform:translateY(-.35rem) rotate(-2deg);transform-origin:12% 100%}& .sc1-dome-bas{transform:translateY(.25rem)}& .sc1-foyer{position:relative;width:90%;aspect-ratio:16/10;margin:-1.1rem 0;border-radius:1.25rem;overflow:hidden;box-shadow:0 0 48px rgba(217,110,48,.35);border:1px solid rgba(240,176,125,.4);z-index:1}& .sc1-foyer img{width:100%;height:100%;object-fit:cover;display:block}& .sc1-lueur{position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,16,14,.28) 0%,transparent 40%,rgba(217,108,44,.24) 100%);pointer-events:none}@keyframes sc1OuvertureHaut{from{transform:translateY(2.1rem) rotate(0deg)}to{transform:translateY(-.85rem) rotate(-4deg)}}@keyframes sc1FoyerEclat{from{transform:scale(.94);opacity:.82}to{transform:scale(1.03);opacity:1}}@media (prefers-reduced-motion:no-preference){& .sc1-dome-haut{animation:sc1OuvertureHaut 1.3s cubic-bezier(.22,1,.36,1) both}& .sc1-foyer img{animation:sc1FoyerEclat 1.4s cubic-bezier(.22,1,.36,1) both}@supports (animation-timeline:scroll()){& .sc1-dome-haut{animation:sc1OuvertureHaut linear both;animation-timeline:scroll(root block);animation-range:0px 280px}}}@media (min-width:52rem){&{padding:clamp(3.5rem,7vw,6.5rem) clamp(1.25rem,4vw,3.5rem)}& .sc1-wrap{grid-template-columns:1.08fr .92fr;gap:clamp(2.25rem,5vw,4rem)}& .sc1-texte{display:block;grid-column:1;grid-row:1}& .enseigne{margin-bottom:.85rem}& h1{font-size:clamp(2.35rem,5.4vw,4.5rem);max-width:13ch;margin:0 0 1.15rem}& .sc1-intro{font-size:clamp(1.05rem,1.35vw,1.24rem);line-height:1.6;margin:0 0 1.85rem}& .sc1-actions{display:flex;flex-wrap:wrap;gap:1rem 1.35rem;align-items:center;margin-bottom:2.2rem}& .sc1-reperes{grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));padding-top:1.25rem}& .sc1-cuivre{grid-column:2;grid-row:1;margin:0 auto}}"
     },
     {
      "type": "mur",
      "ancre": "moments",
-     "titre": "Choisissez l'esprit de votre tablée",
-     "texte": "Du premier morceau de pain trempé dans l'huile jusqu'au café, chaque plat invite au partage à Gentilly.",
+     "titre": "Quatre inspirations portugaises",
+     "texte": "Du pain à l'huile d'olive aux pastéis de nata, ces exemples illustrent des traditions culinaires, pas la carte du Lieutades.",
      "elements": [
       {
        "titre": "Pain rustique, ail et huile d'olive",
-       "texte": "Pour ouvrir l'appétit dès l'arrivée avec des herbes fraîches et une huile parfumée posée sur le bois.",
+       "texte": "Une tranche de pain frottée à l'ail se trempe dans une huile d'olive fruitée.",
        "photo": "huile-pain",
-       "lien": "cuisine-table.html#entrees",
-       "pour": "Dîner à deux, Grande tablée"
+       "lien": "cuisine-table.html#petiscos",
+       "pour": "Petiscos"
       },
       {
        "titre": "Poissons saisis sur la braise",
-       "texte": "Grillés au charbon ardent, relevés de persil plat et d'un quartier de citron pressé à table.",
+       "texte": "Sur les côtes portugaises, les sardines grillées se dégustent volontiers avec un quartier de citron.",
        "photo": "poisson-grille",
        "lien": "cuisine-table.html#braise",
-       "pour": "Grande tablée, Midi et soir"
+       "pour": "Grillades"
       },
       {
-       "titre": "Mijotés servis dans le cuivre",
-       "texte": "Couvercle fermé en cuisine puis soulevé devant vous pour garder toute la chaleur des aromates.",
+       "titre": "Mijotés en cataplana",
+       "texte": "Sous le couvercle de cuivre, la vapeur mêle les parfums des aromates et du bouillon.",
        "photo": "braise-cuivre",
        "lien": "cuisine-table.html#cuivre",
-       "pour": "Grande tablée"
+       "pour": "Mijotés"
       },
       {
-       "titre": "Pastéis dorés et fin de repas",
-       "texte": "Feuilletage croustillant encore tiède, crème fondante et pointe de cannelle pour prolonger la discussion.",
+       "titre": "Pastéis de nata",
+       "texte": "Le feuilletage croustillant contraste avec la crème aux œufs, parfois saupoudrée de cannelle.",
        "photo": "douceur-cannelle",
        "lien": "cuisine-table.html#douceurs",
-       "pour": "Dîner à deux, Midi et soir"
+       "pour": "Pâtisseries"
       }
      ]
     },
@@ -108,57 +108,57 @@
     {
      "type": "scene",
      "ancre": "matieres",
-     "html": "<div class=\"sc2-grille\"><aside class=\"sc2-tranche\"><span class=\"sc2-vertical\">Gentilly · Matières de table</span></aside><div class=\"sc2-corps\"><div class=\"sc2-entete\"><h2>Quatre gestes qui donnent le goût du lieu</h2><p>Touchez une matière pour voir comment elle rythme le service, de l'allumage du gril jusqu'au dernier verre.</p></div><div class=\"sc2-plateau\"><input class=\"sc2-radio\" type=\"radio\" name=\"matiere-lieutades\" id=\"mat-braise\" checked><input class=\"sc2-radio\" type=\"radio\" name=\"matiere-lieutades\" id=\"mat-cuivre\"><input class=\"sc2-radio\" type=\"radio\" name=\"matiere-lieutades\" id=\"mat-huile\"><input class=\"sc2-radio\" type=\"radio\" name=\"matiere-lieutades\" id=\"mat-liege\"><div class=\"sc2-choix\" role=\"group\" aria-label=\"Matières de la table portugaise\"><label for=\"mat-braise\" class=\"sc2-onglet\">Braise de charbon</label><label for=\"mat-cuivre\" class=\"sc2-onglet\">Cuivre martelé</label><label for=\"mat-huile\" class=\"sc2-onglet\">Huile &amp; pain</label><label for=\"mat-liege\" class=\"sc2-onglet\">Liège brut</label></div><div class=\"sc2-panneaux\"><article class=\"sc2-fiche sc2-p1\"><h3>La chaleur franche du gril</h3><p>Saisi au-dessus des braises, le poisson garde une peau dorée et une chair juteuse parfumée par la fumée.</p><p class=\"sc2-detail\">À table : servi simplement avec citron frais, persil et gros sel.</p></article><article class=\"sc2-fiche sc2-p2\"><h3>La vapeur gardée sous le dôme</h3><p>La cataplana en cuivre cuit à l'étouffée et mêle les sucs sans jamais dessécher les morceaux choisis.</p><p class=\"sc2-detail\">À table : le couvercle s'entrouvre au milieu des assiettes chaudes.</p></article><article class=\"sc2-fiche sc2-p3\"><h3>La patience pendant que le feu monte</h3><p>Une bouteille d'huile d'olive aux herbes, une gousse d'ail et une miche tranchée épais ouvrent la soirée.</p><p class=\"sc2-detail\">À table : chacun rompt le pain pendant que la cuisine lance les cuissons.</p></article><article class=\"sc2-fiche sc2-p4\"><h3>Le calme des discussions qui durent</h3><p>Le liège protège le bois des plats brûlants et accompagne l'ouverture des bouteilles partagées entre convives.</p><p class=\"sc2-detail\">À table : demandez conseil à votre arrivée selon l'envie du soir.</p></article></div></div></div></div>",
+     "html": "<div class=\"sc2-grille\"><div class=\"sc2-tranche\"><span class=\"sc2-vertical\">Portugal · Matières de table</span></div><div class=\"sc2-corps\"><div class=\"sc2-entete\"><h2>Quatre matières de la table portugaise</h2><p>Choisissez une matière pour découvrir son rôle dans la cuisine ou à table.</p></div><div class=\"sc2-plateau\"><input class=\"sc2-radio\" type=\"radio\" name=\"matiere-lieutades\" id=\"mat-braise\" checked><input class=\"sc2-radio\" type=\"radio\" name=\"matiere-lieutades\" id=\"mat-cuivre\"><input class=\"sc2-radio\" type=\"radio\" name=\"matiere-lieutades\" id=\"mat-huile\"><input class=\"sc2-radio\" type=\"radio\" name=\"matiere-lieutades\" id=\"mat-liege\"><div class=\"sc2-choix\" role=\"group\" aria-label=\"Matières de la table portugaise\"><label for=\"mat-braise\" class=\"sc2-onglet\">Braise de charbon</label><label for=\"mat-cuivre\" class=\"sc2-onglet\">Cuivre martelé</label><label for=\"mat-huile\" class=\"sc2-onglet\">Huile &amp; pain</label><label for=\"mat-liege\" class=\"sc2-onglet\">Liège brut</label></div><div class=\"sc2-panneaux\"><div class=\"sc2-fiche sc2-p1\"><h3>La chaleur franche du gril</h3><p>La sardine grillée est un classique des fêtes populaires portugaises. Sur la braise, sa peau dore et prend un léger goût fumé.</p><p class=\"sc2-detail\">Une idée d'assaisonnement : citron frais, persil et gros sel.</p></div><div class=\"sc2-fiche sc2-p2\"><h3>La vapeur gardée sous le dôme</h3><p>La cataplana, associée à l'Algarve, se compose de deux coques qui se referment pour une cuisson à l'étouffée.</p><p class=\"sc2-detail\">À l'ouverture, la vapeur emporte les parfums de l'ail et des herbes.</p></div><div class=\"sc2-fiche sc2-p3\"><h3>Le pain pour goûter l'huile</h3><p>Une mie épaisse absorbe l'huile d'olive et permet d'en apprécier les notes fruitées ou poivrées.</p><p class=\"sc2-detail\">Un geste simple : frotter le pain avec une gousse d'ail avant de le tremper.</p></div><div class=\"sc2-fiche sc2-p4\"><h3>Le liège sous le cuivre</h3><p>Le Portugal est une terre de chênes-lièges. Leur écorce fournit une matière légère et isolante.</p><p class=\"sc2-detail\">À table, le liège protège le bois de la chaleur du récipient.</p></div></div></div></div></div>",
      "css": "& { background: linear-gradient(155deg, #271a14 0%, #1c130f 100%); color: #f5ebe0; padding: clamp(3.5rem, 7vw, 6rem) clamp(1.25rem, 4vw, 3.5rem); border-top: 1px solid rgba(217, 130, 76, 0.2); border-bottom: 1px solid rgba(217, 130, 76, 0.2); } & .sc2-grille { max-width: 74rem; margin: 0 auto; display: grid; gap: 2rem; } & .sc2-tranche { display: flex; align-items: center; } & .sc2-vertical { color: #df9766; font-size: 0.9rem; letter-spacing: 0.08em; border-left: 2px solid #c96e3a; padding-left: 0.75rem; } & .sc2-entete h2 { font-family: var(--titre); font-size: clamp(1.9rem, 3.6vw, 3rem); line-height: 1.12; margin: 0 0 0.85rem; color: #fbf3ea; max-width: 18ch; } & .sc2-entete p { color: #d8c6b6; font-size: 1.05rem; line-height: 1.6; max-width: 48ch; margin: 0 0 2rem; } & .sc2-plateau { position: relative; background: radial-gradient(circle at 85% 20%, rgba(217, 130, 76, 0.14), transparent 55%), #322119; border: 1px solid rgba(232, 165, 116, 0.3); border-radius: 1.35rem; padding: clamp(1.25rem, 3vw, 2.25rem); box-shadow: 0 20px 44px rgba(0, 0, 0, 0.32); } & .sc2-radio { -webkit-appearance: none; appearance: none; position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; border: 0; background: transparent; pointer-events: none; } & .sc2-choix { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-bottom: 1.75rem; padding-bottom: 1.25rem; border-bottom: 1px solid rgba(232, 165, 116, 0.2); } & .sc2-onglet { cursor: pointer; padding: 0.65rem 1.1rem; border-radius: 999px; background: rgba(20, 13, 10, 0.55); color: #e6d5c6; border: 1px solid rgba(232, 165, 116, 0.28); font-size: 0.95rem; font-weight: 500; transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease; } & .sc2-onglet:hover { border-color: #f0b07d; color: #ffffff; } & #mat-braise:focus-visible ~ .sc2-choix label[for=\"mat-braise\"], & #mat-cuivre:focus-visible ~ .sc2-choix label[for=\"mat-cuivre\"], & #mat-huile:focus-visible ~ .sc2-choix label[for=\"mat-huile\"], & #mat-liege:focus-visible ~ .sc2-choix label[for=\"mat-liege\"] { outline: 2px solid #f4be91; outline-offset: 3px; } & #mat-braise:checked ~ .sc2-choix label[for=\"mat-braise\"], & #mat-cuivre:checked ~ .sc2-choix label[for=\"mat-cuivre\"], & #mat-huile:checked ~ .sc2-choix label[for=\"mat-huile\"], & #mat-liege:checked ~ .sc2-choix label[for=\"mat-liege\"] { background: #c96e3a; color: #19100c; border-color: #f0b07d; font-weight: 600; } & .sc2-fiche { display: none; } & #mat-braise:checked ~ .sc2-panneaux .sc2-p1, & #mat-cuivre:checked ~ .sc2-panneaux .sc2-p2, & #mat-huile:checked ~ .sc2-panneaux .sc2-p3, & #mat-liege:checked ~ .sc2-panneaux .sc2-p4 { display: block; animation: sc2Apparition 0.35s ease both; } & .sc2-fiche h3 { font-family: var(--titre); font-size: clamp(1.45rem, 2.4vw, 2rem); margin: 0 0 0.75rem; color: #fdf5ec; } & .sc2-fiche p { font-size: 1.06rem; line-height: 1.65; color: #e8d8ca; max-width: 52ch; margin: 0 0 1rem; } & .sc2-fiche .sc2-detail { margin: 1.2rem 0 0; padding: 0.85rem 1.1rem; background: rgba(18, 12, 9, 0.52); border-left: 3px solid #e39a67; border-radius: 0 0.65rem 0.65rem 0; color: #f4c8a6; font-size: 0.96rem; } @keyframes sc2Apparition { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } } @media (prefers-reduced-motion: reduce) { & .sc2-fiche { animation: none !important; } } @media (min-width: 52rem) { & .sc2-grille { grid-template-columns: 3.5rem 1fr; align-items: stretch; } & .sc2-tranche { justify-content: center; border-right: 1px solid rgba(232, 165, 116, 0.2); } & .sc2-vertical { writing-mode: vertical-rl; transform: rotate(180deg); border-left: none; padding-left: 0; white-space: nowrap; } }"
     },
     {
      "type": "texte_photo",
      "ancre": "soir",
-     "titre": "Quand la salle s'apaise autour des verres",
-     "texte": "Le soir à Gentilly, la lumière baisse d'un ton et laisse toute la place aux conversations longues.\nLes verres accompagnent le rythme du gril, que vous veniez dîner à deux ou réunir une grande tablée.",
+     "titre": "Du Douro à l'Alentejo",
+     "texte": "La cuisine portugaise se découvre aussi à travers ses régions viticoles. Des coteaux du Douro aux plaines de l'Alentejo, les raisins et les paysages changent.\nLes boissons proposées au Lieutades restent à confirmer.",
      "photo": "verres-soir",
      "action": {
-      "texte": "Découvrir les spécialités",
+      "texte": "Explorer les traditions culinaires",
       "lien": "cuisine-table.html"
      }
     },
     {
      "type": "scene",
      "ancre": "carnet-salle",
-     "html": "<div class=\"sc3-billet\"><div class=\"sc3-dentelle\" aria-hidden=\"true\"></div><div class=\"sc3-interieur\"><div class=\"sc3-principal\"><h2>Un appel direct pour retenir votre table</h2><p>Au Lieutades, la réservation privilégie la parole simple : nombre de convives, moment souhaité et envie d'un plat partagé.</p><ul class=\"sc3-liste\"><li><strong>Pour un repas à deux</strong><span>Indiquez simplement le service du midi ou du soir qui vous convient.</span></li><li><strong>Pour une grande tablée</strong><span>Prévenez à l'avance afin que la salle rapproche les tables confortablement.</span></li></ul><a class=\"btn\" href=\"reserver.html\">Préparer mon appel</a></div><aside class=\"sc3-encart\" aria-label=\"Transparence de la maquette\"><h3>Repère de maquette</h3><p>Cette présentation non officielle n'invente ni numéro de téléphone, ni horaires, ni grille tarifaire.</p><p>La fiche dédiée rassemble tout ce qu'il faut préciser dès l'ajout des coordonnées officielles à Gentilly.</p><a class=\"sc3-fiche-lien\" href=\"reserver.html\">Ouvrir la fiche pratique</a></aside></div></div>",
+     "html": "<div class=\"sc3-billet\"><div class=\"sc3-dentelle\" aria-hidden=\"true\"></div><div class=\"sc3-interieur\"><div class=\"sc3-principal\"><h2>Que préparer avant votre appel ?</h2><p>Notez le nombre de convives, la date et l'heure souhaitées. Gardez une autre possibilité si votre premier choix ne convient pas.</p><ul class=\"sc3-liste\"><li><strong>Votre visite</strong><span>Demandez si le restaurant est ouvert à la date choisie et comment réserver.</span></li><li><strong>Votre tablée</strong><span>Précisez le nombre d'adultes et d'enfants ainsi que vos besoins particuliers.</span></li></ul><a class=\"btn\" href=\"reserver.html\">Préparer mon appel</a></div><div class=\"sc3-encart\"><h3>Maquette non officielle</h3><p>Le numéro du restaurant, son adresse exacte et ses horaires restent à confirmer.</p><p>Le mémo vous aide à préparer vos questions. Il ne transmet aucune réservation.</p><a class=\"sc3-fiche-lien\" href=\"reserver.html#preparer-appel\">Ouvrir la fiche pratique</a></div></div></div>",
      "css": "& { background: #18120f; padding: clamp(3rem, 6vw, 5.5rem) clamp(1.1rem, 4vw, 3rem); } & .sc3-billet { max-width: 68rem; margin: 0 auto; background: #f3eadf; color: #211814; border-radius: 0.35rem 0.35rem 1.15rem 1.15rem; box-shadow: 0 24px 54px rgba(0, 0, 0, 0.42); overflow: hidden; border: 1px solid #dccab6; } & .sc3-dentelle { height: 12px; background: repeating-linear-gradient(90deg, #18120f 0 10px, #f3eadf 10px 22px); border-bottom: 1px dashed #bfa58c; } & .sc3-interieur { padding: clamp(1.6rem, 4vw, 3.2rem); display: grid; gap: clamp(1.75rem, 4vw, 3rem); align-items: start; } & .sc3-principal h2 { font-family: var(--titre); font-size: clamp(1.85rem, 3.3vw, 2.75rem); line-height: 1.12; color: #1d1410; margin: 0 0 0.9rem; max-width: 18ch; } & .sc3-principal > p { color: #3d2e27; font-size: 1.05rem; line-height: 1.6; max-width: 48ch; margin: 0 0 1.5rem; } & .sc3-liste { list-style: none; padding: 0; margin: 0 0 1.85rem; display: grid; gap: 1rem; } & .sc3-liste li { padding: 0.95rem 1.15rem; background: #ebe0d2; border-left: 3px solid #9c441b; border-radius: 0 0.55rem 0.55rem 0; display: flex; flex-direction: column; gap: 0.2rem; } & .sc3-liste strong { color: #1d1410; font-size: 1rem; } & .sc3-liste span { color: #4a3830; font-size: 0.95rem; line-height: 1.5; } & .sc3-encart { background: #e7d9c8; border: 1px solid #cbb59d; border-radius: 0.85rem; padding: 1.5rem; } & .sc3-encart h3 { font-family: var(--titre); font-size: 1.3rem; color: #7d3312; margin: 0 0 0.65rem; } & .sc3-encart p { color: #3a2b24; font-size: 0.95rem; line-height: 1.55; margin: 0 0 0.85rem; } & .sc3-fiche-lien { display: inline-block; color: #7d3312; font-weight: 600; text-decoration: underline; text-underline-offset: 0.24em; margin-top: 0.25rem; } & .sc3-fiche-lien:hover, & .sc3-fiche-lien:focus-visible { color: #1d1410; } @media (min-width: 52rem) { & .sc3-interieur { grid-template-columns: 1.35fr 0.85fr; } }"
     },
     {
      "type": "questions",
      "ancre": "repere-questions",
-     "titre": "Avant de retenir votre table à Gentilly",
+     "titre": "Les questions à poser au restaurant",
      "elements": [
       {
-       "question": "Comment réserver une table au Lieutades ?",
-       "reponse": "La réservation privilégie un échange téléphonique direct, sans création de compte ni prépaiement en ligne. La page dédiée récapitule les précisions utiles à préparer avant votre appel."
+       "question": "Comment réserver et faut-il verser un acompte ?",
+       "reponse": "Demandez quel moyen de réservation utiliser, si un paiement est nécessaire et comment modifier ou annuler votre demande."
       },
       {
-       "question": "Accueillez-vous les repas de famille et les groupes ?",
-       "reponse": "La table portugaise est pensée pour les plats posés au milieu et les tablées conviviales. Indiquer à l'avance le nombre exact de convives aide la salle à préparer votre accueil."
+       "question": "Le restaurant peut-il accueillir notre groupe ?",
+       "reponse": "Indiquez le nombre de convives et demandez si vous pouvez vous installer ensemble à la date souhaitée."
       },
       {
-       "question": "Pourquoi les prix et les horaires ne sont-ils pas affichés ?",
-       "reponse": "Ce site est une maquette non officielle conçue sans inventer aucun tarif, horaire d'ouverture ni téléphone. Les emplacements sont prêts à recevoir les informations vérifiées du restaurant à Gentilly."
+       "question": "Quels sont les horaires et les tarifs ?",
+       "reponse": "La maquette ne dispose pas de ces informations. Demandez les horaires du jour choisi et la carte à jour avec ses prix."
       },
       {
-       "question": "Que choisir lors d'une première visite ?",
-       "reponse": "Ouvrez le repas avec le pain rustique et l'huile d'olive aux herbes, puis partagez une grillade ou une cataplana. Gardez une place pour une pâtisserie feuilletée tiède à la cannelle."
+       "question": "Quelles spécialités portugaises figurent à la carte ?",
+       "reponse": "Les plats illustrés sont des inspirations. Si une recette vous attire, demandez au restaurant s'il la propose."
       }
      ]
     },
     {
      "type": "appel",
      "ancre": "reserver-maintenant",
-     "titre": "Prêt à passer à table à Gentilly",
-     "texte": "Retrouvez en un coup d'œil les repères d'accès et préparez votre réservation pour le déjeuner ou le dîner.",
+     "titre": "Votre mémo de réservation",
+     "texte": "Préparez les renseignements utiles à votre visite à Gentilly. Le numéro du restaurant reste à confirmer.",
      "action": {
-      "texte": "Réserver une table",
-      "lien": "reserver.html"
+      "texte": "Préparer mon appel",
+      "lien": "reserver.html#preparer-appel"
      }
     }
    ]
@@ -171,13 +171,13 @@
     {
      "type": "entete",
      "titre": "Du pain tiède à la braise vive",
-     "texte": "Au Lieutades à Gentilly, le repas avance par plats posés au centre, entre grillades saisies sur le feu, recettes mijotées en cuivre et pâtisseries dorées.",
-     "photo": "grillade-feu"
+     "texte": "Inspirations portugaises · Carte du restaurant à confirmer",
+     "photo": "poisson-grille"
     },
     {
      "type": "scene",
      "ancre": "rythme-repas",
-     "html": "<div class=\"ct-wrap\"><div class=\"ct-head\"><h2>Le repas portugais en quatre gestes de table</h2><p>Choisissez un moment du service pour voir comment la table se garnit du premier verre jusqu'au café.</p></div><div class=\"ct-board\"><input class=\"ct-rad\" type=\"radio\" name=\"temps-table\" id=\"tp-1\" checked><input class=\"ct-rad\" type=\"radio\" name=\"temps-table\" id=\"tp-2\"><input class=\"ct-rad\" type=\"radio\" name=\"temps-table\" id=\"tp-3\"><input class=\"ct-rad\" type=\"radio\" name=\"temps-table\" id=\"tp-4\"><div class=\"ct-tabs\" role=\"group\" aria-label=\"Les quatre temps du repas\"><label for=\"tp-1\" class=\"ct-tab\"><span>Ouverture</span><strong>Petiscos à picorer</strong></label><label for=\"tp-2\" class=\"ct-tab\"><span>Sur le gril</span><strong>Saisi à la braise</strong></label><label for=\"tp-3\" class=\"ct-tab\"><span>Au milieu</span><strong>Servir au cuivre</strong></label><label for=\"tp-4\" class=\"ct-tab\"><span>Fin de table</span><strong>Pâte feuilletée &amp; cannelle</strong></label></div><div class=\"ct-stage\"><div class=\"ct-dish\" aria-hidden=\"true\"><svg viewBox=\"0 0 320 260\" class=\"ct-svg\"><rect x=\"14\" y=\"18\" width=\"292\" height=\"224\" rx=\"28\" fill=\"#241914\" stroke=\"#704932\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"130\" r=\"74\" fill=\"#2f1f18\" stroke=\"#c87d4b\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"130\" r=\"52\" class=\"ct-ring-center\" fill=\"#3d261c\" stroke=\"#e09b67\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><circle cx=\"58\" cy=\"72\" r=\"20\" class=\"ct-plate-side\" fill=\"#2b1d17\" stroke=\"#9c6644\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"72\" r=\"20\" class=\"ct-plate-side\" fill=\"#2b1d17\" stroke=\"#9c6644\" stroke-width=\"2\"/><circle cx=\"58\" cy=\"188\" r=\"20\" class=\"ct-plate-side\" fill=\"#2b1d17\" stroke=\"#9c6644\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"188\" r=\"20\" class=\"ct-plate-side\" fill=\"#2b1d17\" stroke=\"#9c6644\" stroke-width=\"2\"/><path d=\"M126 130 Q160 94 194 130\" class=\"ct-lid-arc\" fill=\"none\" stroke=\"#f0b37e\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></div><div class=\"ct-panels\"><article class=\"ct-panel ct-p1\"><h3>Les petites assiettes qui ouvrent l'appétit</h3><p>On rompt le pain rustique dans l'huile d'olive parfumée pendant que chacun choisit la suite. La table prend son rythme sans presse.</p><a class=\"btn\" href=\"cuisine-table.html#petiscos\">Voir l'esprit des petiscos</a></article><article class=\"ct-panel ct-p2\"><h3>La chaleur franche du gril au charbon</h3><p>Poissons entiers et viandes grillées arrivent marqués par la flamme, relevés simplement de gros sel, de citron frais et d'herbes.</p><a class=\"btn\" href=\"cuisine-table.html#braise\">Découvrir les grillades</a></article><article class=\"ct-panel ct-p3\"><h3>Le récipient en cuivre ouvert devant les convives</h3><p>Le couvercle se soulève à table pour libérer les parfums d'ail, de coriandre ou de bouillon chaud. On sert chaque assiette à la louche.</p><a class=\"btn\" href=\"cuisine-table.html#cuivre\">Explorer les mijotés</a></article><article class=\"ct-panel ct-p4\"><h3>Le croustillant tiède avant le dernier café</h3><p>Une pâte fine et dorée garnie de crème aux œufs, saupoudrée de cannelle selon l'envie, prolonge la conversation en douceur.</p><a class=\"btn\" href=\"cuisine-table.html#douceurs\">Finir sur les douceurs</a></article></div></div></div></div>",
+     "html": "<div class=\"ct-wrap\"><div class=\"ct-head\"><h2>Le repas portugais en quatre gestes</h2><p>Choisissez un geste pour découvrir un exemple de tradition culinaire portugaise.</p></div><div class=\"ct-board\"><input class=\"ct-rad\" type=\"radio\" name=\"temps-table\" id=\"tp-1\" checked><input class=\"ct-rad\" type=\"radio\" name=\"temps-table\" id=\"tp-2\"><input class=\"ct-rad\" type=\"radio\" name=\"temps-table\" id=\"tp-3\"><input class=\"ct-rad\" type=\"radio\" name=\"temps-table\" id=\"tp-4\"><div class=\"ct-tabs\" role=\"group\" aria-label=\"Les quatre gestes du repas\"><label for=\"tp-1\" class=\"ct-tab\"><span>Ouverture</span><strong>Picorer des petiscos</strong></label><label for=\"tp-2\" class=\"ct-tab\"><span>Sur le gril</span><strong>Saisir à la braise</strong></label><label for=\"tp-3\" class=\"ct-tab\"><span>Au milieu</span><strong>Ouvrir la cataplana</strong></label><label for=\"tp-4\" class=\"ct-tab\"><span>Fin du repas</span><strong>Goûter un pastel</strong></label></div><div class=\"ct-stage\"><div class=\"ct-dish\" aria-hidden=\"true\"><svg viewBox=\"0 0 320 260\" class=\"ct-svg\"><rect x=\"14\" y=\"18\" width=\"292\" height=\"224\" rx=\"28\" fill=\"#241914\" stroke=\"#704932\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"130\" r=\"74\" fill=\"#2f1f18\" stroke=\"#c87d4b\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"130\" r=\"52\" class=\"ct-ring-center\" fill=\"#3d261c\" stroke=\"#e09b67\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><circle cx=\"58\" cy=\"72\" r=\"20\" class=\"ct-plate-side\" fill=\"#2b1d17\" stroke=\"#9c6644\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"72\" r=\"20\" class=\"ct-plate-side\" fill=\"#2b1d17\" stroke=\"#9c6644\" stroke-width=\"2\"/><circle cx=\"58\" cy=\"188\" r=\"20\" class=\"ct-plate-side\" fill=\"#2b1d17\" stroke=\"#9c6644\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"188\" r=\"20\" class=\"ct-plate-side\" fill=\"#2b1d17\" stroke=\"#9c6644\" stroke-width=\"2\"/><path d=\"M126 130 Q160 94 194 130\" class=\"ct-lid-arc\" fill=\"none\" stroke=\"#f0b37e\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></div><div class=\"ct-panels\"><div class=\"ct-panel ct-p1\"><h3>Les petites assiettes à partager</h3><p>Au Portugal, les petiscos sont de petites portions que l'on partage. Un morceau de pain permet de recueillir les dernières gouttes d'huile parfumée.</p><a class=\"btn\" href=\"cuisine-table.html#petiscos\">Découvrir les petiscos</a></div><div class=\"ct-panel ct-p2\"><h3>La chaleur franche de la braise</h3><p>La sardine entière illustre cette cuisson traditionnelle. Sa peau se colore sur la grille tandis que la chair reste tendre.</p><a class=\"btn\" href=\"cuisine-table.html#braise\">Explorer les grillades</a></div><div class=\"ct-panel ct-p3\"><h3>Le couvercle de cuivre se soulève</h3><p>Dans les recettes de l'Algarve, la cataplana emprisonne la vapeur. À l'ouverture, on retrouve les parfums du bouillon et des aromates.</p><a class=\"btn\" href=\"cuisine-table.html#cuivre\">Explorer les mijotés</a></div><div class=\"ct-panel ct-p4\"><h3>Le croustillant d'un pastel de nata</h3><p>Sous sa surface dorée, cette pâtisserie portugaise associe une crème aux œufs et de fines couches de pâte feuilletée.</p><a class=\"btn\" href=\"cuisine-table.html#douceurs\">Découvrir les douceurs</a></div></div></div></div></div>",
      "css": "& { padding: clamp(3.5rem, 7vw, 6.5rem) 1.25rem; background: #16100d; color: #f6ede4; }\n& .ct-wrap { max-width: 72rem; margin: 0 auto; }\n& .ct-head { max-width: 40rem; margin-bottom: 2.25rem; }\n& .ct-head h2 { font-family: var(--titre); font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.1; margin: 0 0 0.85rem; color: #fbf4ec; }\n& .ct-head p { margin: 0; font-size: 1.06rem; line-height: 1.6; color: #d9c5b2; }\n& .ct-rad { -webkit-appearance: none; appearance: none; position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; border: 0; background: transparent; pointer-events: none; }\n& .ct-board { position: relative; background: #201612; border: 1px solid #4a3326; border-radius: 1.25rem; padding: clamp(1.1rem, 3vw, 2rem); box-shadow: 0 22px 50px rgba(0, 0, 0, 0.35); }\n& .ct-tabs { display: grid; grid-template-columns: 1fr; gap: 0.65rem; margin-bottom: 1.75rem; }\n& .ct-tab { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.9rem 1.05rem; border-radius: 0.85rem; background: #18110e; border: 1px solid #3f2b20; cursor: pointer; transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease; }\n& .ct-tab span { font-size: 0.88rem; color: #cfa987; }\n& .ct-tab strong { font-size: 1.02rem; color: #f8efe6; font-weight: 600; }\n& .ct-tab:hover { border-color: #c87d4b; transform: translateY(-2px); }\n& #tp-1:focus-visible ~ .ct-tabs label[for=\"tp-1\"], & #tp-2:focus-visible ~ .ct-tabs label[for=\"tp-2\"], & #tp-3:focus-visible ~ .ct-tabs label[for=\"tp-3\"], & #tp-4:focus-visible ~ .ct-tabs label[for=\"tp-4\"] { outline: 2px solid #f0b37e; outline-offset: 3px; }\n& #tp-1:checked ~ .ct-tabs label[for=\"tp-1\"], & #tp-2:checked ~ .ct-tabs label[for=\"tp-2\"], & #tp-3:checked ~ .ct-tabs label[for=\"tp-3\"], & #tp-4:checked ~ .ct-tabs label[for=\"tp-4\"] { background: #332017; border-color: #e0925b; }\n& .ct-stage { display: grid; grid-template-columns: 1fr; gap: 1.5rem; align-items: center; }\n& .ct-dish { background: #18100d; border-radius: 1rem; padding: 0.75rem; border: 1px solid #3a271d; }\n& .ct-svg { width: 100%; max-width: 22rem; height: auto; display: block; margin: 0 auto; }\n& .ct-ring-center, & .ct-plate-side, & .ct-lid-arc { transition: transform 0.4s ease, opacity 0.4s ease, stroke 0.4s ease; transform-origin: 160px 130px; }\n& #tp-1:checked ~ .ct-stage .ct-plate-side { stroke: #f0b37e; transform: scale(1.06); }\n& #tp-2:checked ~ .ct-stage .ct-ring-center { stroke: #eb7a3b; transform: scale(1.08); }\n& #tp-3:checked ~ .ct-stage .ct-lid-arc { transform: translateY(-14px); stroke: #ffd0a6; }\n& #tp-4:checked ~ .ct-stage .ct-ring-center { transform: scale(0.86); stroke: #f3c184; }\n& .ct-panel { display: none; }\n& #tp-1:checked ~ .ct-stage .ct-p1, & #tp-2:checked ~ .ct-stage .ct-p2, & #tp-3:checked ~ .ct-stage .ct-p3, & #tp-4:checked ~ .ct-stage .ct-p4 { display: block; animation: ctReveal 0.35s ease; }\n& .ct-panel h3 { font-family: var(--titre); font-size: clamp(1.45rem, 2.6vw, 2.05rem); margin: 0 0 0.75rem; color: #fff6ed; line-height: 1.2; }\n& .ct-panel p { margin: 0 0 1.35rem; font-size: 1.05rem; line-height: 1.65; color: #dfd0c1; max-width: 34rem; }\n@keyframes ctReveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }\n@media (prefers-reduced-motion: reduce) { & .ct-panel { animation: none !important; } }\n@media (min-width: 52rem) { & .ct-tabs { grid-template-columns: repeat(4, 1fr); } & .ct-stage { grid-template-columns: 19rem 1fr; gap: 2.5rem; padding: 0.5rem 0.75rem; } }"
     },
     {
@@ -185,61 +185,61 @@
      "elements": [
       {
        "ancre": "petiscos",
-       "titre": "Petiscos et pain partagé dès l'arrivée",
-       "texte": "Au Portugal, la table commence par des bouchées franches que chacun saisit au centre. Huile d'olive fruitée, ail doux, herbes fraîches et pain tranché ouvrent la discussion pendant que la cuisine lance les cuissons.",
+       "titre": "Petiscos et pain partagé",
+       "texte": "Les petiscos désignent de petites préparations à partager. Une tranche de pain accompagne volontiers les bouchées et permet de savourer leur sauce.",
        "points": [
-        "Assiettes posées au milieu pour toute la tablée",
-        "Assaisonnements simples à l'huile d'olive et aux herbes",
-        "Idéal pour patienter pendant la cuisson sur la braise"
+        "Des petites assiettes au milieu de la table",
+        "Du pain à tremper dans l'huile d'olive",
+        "De l'ail et des herbes pour parfumer les bouchées"
        ],
        "photo": "huile-pain",
        "action": {
-        "texte": "Retenir une table",
+        "texte": "Préparer mon appel",
         "lien": "reserver.html"
        }
       },
       {
        "ancre": "braise",
-       "titre": "Poissons et viandes saisis sur la braise",
-       "texte": "Le gril donne le ton de la maison avec une cuisson vive qui garde le moelleux sous une peau croustillante. Un quartier de citron, du gros sel et du persil suffisent à accompagner ce qui sort du feu.",
+       "titre": "La sardine sur la braise",
+       "texte": "Au Portugal, la sardine grillée accompagne notamment les fêtes de juin. Le poisson entier prend sur le gril une couleur dorée et un léger parfum de fumée.",
        "points": [
-        "Cuisson minute à la flamme vive",
-        "Saveurs nettes de grillé, de citron et d'huile d'olive",
-        "Servi chaud dès la sortie du gril"
+        "Une peau saisie par la chaleur",
+        "Du gros sel pour relever la chair",
+        "Un quartier de citron selon les goûts"
        ],
-       "photo": "poisson-grille",
+       "photo": "sardines-braise",
        "action": {
-        "texte": "Préparer votre venue",
+        "texte": "Préparer ma venue",
         "lien": "reserver.html"
        }
       },
       {
        "ancre": "cuivre",
-       "titre": "Mijotés généreux servis dans le cuivre",
-       "texte": "Certaines recettes portugaises gagnent à cuire à couvert pour mêler les sucs, les aromates et la garniture. Posé sur un dessous-de-plat en liège ou en bois, le récipient garde sa chaleur tout au long du repas.",
+       "titre": "Les mijotés en cataplana",
+       "texte": "Cette spécialité de l'Algarve porte le nom du récipient dans lequel elle mijote. Les deux coques se referment pour retenir la vapeur et les sucs de cuisson.",
        "points": [
-        "Cuisson étouffée qui concentre les arômes",
-        "Service convivial directement au centre de la table",
-        "Parfait pour les repas de famille ou entre amis à Gentilly"
+        "Une cuisson à l'étouffée",
+        "Des recettes de poisson ou de fruits de mer",
+        "Un récipient à ouvrir au centre de la table"
        ],
        "photo": "braise-cuivre",
        "action": {
-        "texte": "Annoncer une tablée",
+        "texte": "Préparer mes questions",
         "lien": "reserver.html"
        }
       },
       {
        "ancre": "douceurs",
-       "titre": "Douceurs dorées et parfum de cannelle",
-       "texte": "En fin de repas, les traditions pâtissières portugaises jouent le contraste entre feuilletage croustillant et crème fondante. Servies tièdes ou à température de salle, elles s'accompagnent volontiers d'un café serré.",
+       "titre": "Feuilletage doré et parfum de cannelle",
+       "texte": "Le pastel de nata joue sur le contraste entre les bords croustillants de la pâte et le cœur crémeux. Au Portugal, il se déguste aussi avec un café serré.",
        "points": [
-        "Feuilletage doré et cœur crémeux aux œufs",
-        "Cannelle proposée selon le goût de chacun",
-        "Conclusion légère après un plat partagé"
+        "Une pâte feuilletée en fines couches",
+        "Une crème aux œufs dorée au four",
+        "Une pincée de cannelle selon les goûts"
        ],
        "photo": "douceur-cannelle",
        "action": {
-        "texte": "Réserver par téléphone",
+        "texte": "Préparer mon appel",
         "lien": "reserver.html"
        }
       }
@@ -248,33 +248,33 @@
     {
      "type": "scene",
      "ancre": "ardoise-maison",
-     "html": "<div class=\"ar-shell\"><div class=\"ar-note\"><p class=\"ar-stamp\">Maquette honnête — aucun tarif inventé</p><h2>L'ardoise officielle et les prix seront affichés par le restaurant</h2><p>Une vraie table portugaise évolue avec les arrivages et les cuissons du jour. Plutôt que d'annoncer des montants fictifs, cet emplacement attend la carte et les formules validées par Le Lieutades à Gentilly.</p></div><div class=\"ar-slate\"><div class=\"ar-row\"><span class=\"ar-name\">Suggestions du gril &amp; arrivages</span><span class=\"ar-slot\">Tarif officiel à renseigner</span></div><div class=\"ar-row\"><span class=\"ar-name\">Plats mijotés à partager à deux ou plus</span><span class=\"ar-slot\">Selon l'ardoise du jour</span></div><div class=\"ar-row\"><span class=\"ar-name\">Formules du midi &amp; desserts maison</span><span class=\"ar-slot\">À confirmer par la salle</span></div><p class=\"ar-foot\">Lors de votre appel pour réserver, vous pourrez demander les spécialités prévues au service souhaité.</p></div></div>",
+     "html": "<div class=\"ar-shell\"><div class=\"ar-note\"><p class=\"ar-stamp\">Maquette non officielle</p><h2>Carte et tarifs officiels à confirmer</h2><p>Ces exemples présentent la cuisine portugaise. Ils ne constituent pas la carte du Lieutades à Gentilly.</p></div><div class=\"ar-slate\"><div class=\"ar-row\"><span class=\"ar-name\">Carte du restaurant</span><span class=\"ar-slot\">À confirmer</span></div><div class=\"ar-row\"><span class=\"ar-name\">Tarifs officiels</span><span class=\"ar-slot\">À confirmer</span></div><p class=\"ar-foot\">Pour connaître les plats et leurs prix, demandez la carte en vigueur à la date de votre visite.</p></div></div>",
      "css": "& { padding: clamp(3.5rem, 7vw, 6rem) 1.25rem; background: #f4ebe0; color: #211610; }\n& .ar-shell { max-width: 70rem; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: start; }\n& .ar-note h2 { font-family: var(--titre); font-size: clamp(1.85rem, 3.6vw, 2.85rem); line-height: 1.12; margin: 0 0 1rem; color: #1d120c; }\n& .ar-note p { margin: 0; font-size: 1.05rem; line-height: 1.65; color: #4e382b; }\n& .ar-stamp { display: inline-block; margin-bottom: 0.9rem !important; padding: 0.35rem 0.75rem; border-radius: 999px; background: #e5d2bc; color: #5a341b !important; font-size: 0.9rem !important; font-weight: 600; }\n& .ar-slate { background: #1c1410; color: #f7efe7; border-radius: 1.15rem; padding: clamp(1.35rem, 3vw, 2.2rem); border-left: 6px solid #c97b47; box-shadow: 0 18px 40px rgba(33, 22, 16, 0.16); }\n& .ar-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.5rem 1rem; padding: 0.95rem 0; border-bottom: 1px dashed #4d372b; }\n& .ar-name { font-weight: 600; font-size: 1.03rem; color: #fbf3eb; }\n& .ar-slot { font-size: 0.92rem; color: #e2a273; background: #2c1e17; padding: 0.25rem 0.65rem; border-radius: 0.45rem; }\n& .ar-foot { margin: 1.15rem 0 0; font-size: 0.95rem; line-height: 1.55; color: #d5c1af; }\n@media (min-width: 52rem) { & .ar-shell { grid-template-columns: 1.05fr 0.95fr; gap: 3rem; } & .ar-slate { transform: translateY(0.75rem); } }"
     },
     {
      "type": "lignes",
      "ancre": "accompagnements",
-     "titre": "Ce qui donne le ton d'une vraie tablée",
-     "texte": "Au-delà du plat principal, l'accueil portugais tient à l'abondance simple posée à portée de main.",
+     "titre": "Les questions à poser avant votre repas",
+     "texte": "Pour choisir selon vos goûts et vos besoins, vérifiez ces points directement auprès du restaurant.",
      "effet": "fluide",
      "elements": [
       {
-       "titre": "Garnitures pensées pour circuler à table",
-       "texte": "Pommes de terre fondantes, riz parfumé ou salade fraîche accompagnent les grillades sans figer les assiettes."
+       "titre": "Quelles garnitures accompagnent le plat ?",
+       "texte": "Demandez quels accompagnements sont prévus, s'ils sont compris dans le prix et si vous pouvez les choisir."
       },
       {
-       "titre": "Conseil direct au moment de commander",
-       "texte": "La salle guide volontiers sur les portions à partager selon l'appétit des adultes et des enfants."
+       "titre": "Quelles portions peut-on partager ?",
+       "texte": "Précisez le nombre de convives et demandez si certains plats conviennent à plusieurs personnes."
       },
       {
-       "titre": "Boissons et accords de repas",
-       "texte": "La sélection officielle des vins portugais, boissons fraîches et cafés sera précisée sur la carte du restaurant."
+       "titre": "Quelles boissons figurent à la carte ?",
+       "texte": "Demandez quelles boissons sont proposées, avec ou sans alcool, et à quels tarifs."
       },
       {
-       "titre": "Demandes particulières à l'avance",
-       "texte": "Un coup de fil avant votre venue permet de vérifier la disponibilité d'un plat mijoté pour un groupe.",
+       "titre": "Le restaurant peut-il répondre à une demande particulière ?",
+       "texte": "Signalez toute allergie ou contrainte alimentaire et demandez quelles précautions sont possibles avant de commander.",
        "action": {
-        "texte": "Préparer l'appel",
+        "texte": "Préparer mon appel",
         "lien": "reserver.html"
        }
       }
@@ -303,61 +303,61 @@
    "sections": [
     {
      "type": "entete",
-     "titre": "Retenir votre table par téléphone",
-     "texte": "Un échange direct avec la salle reste la façon la plus sûre de préparer votre repas à Gentilly. Cette maquette rassemble vos repères sans inventer de coordonnées.",
+     "titre": "Préparer votre réservation",
+     "texte": "Maquette non officielle : le numéro du restaurant, son adresse et ses horaires restent à confirmer.",
      "photo": "verres-soir"
     },
     {
      "type": "scene",
      "ancre": "preparer-appel",
-     "html": "<div class=\"rv-grid\"><div class=\"rv-prep\"><h2>Préparez votre appel en trois choix</h2><p>Cochez vos repères ci-dessous pour avoir sous les yeux tout ce qu'il est utile d'annoncer au téléphone.</p><input class=\"rv-in\" type=\"radio\" name=\"convives\" id=\"cv-2\" checked><input class=\"rv-in\" type=\"radio\" name=\"convives\" id=\"cv-4\"><input class=\"rv-in\" type=\"radio\" name=\"convives\" id=\"cv-8\"><input class=\"rv-in\" type=\"radio\" name=\"service\" id=\"sv-midi\" checked><input class=\"rv-in\" type=\"radio\" name=\"service\" id=\"sv-soir\"><input class=\"rv-in\" type=\"checkbox\" id=\"opt-partage\"><div class=\"rv-group\"><p class=\"rv-lbl\">Combien serez-vous à table ?</p><div class=\"rv-pills\"><label for=\"cv-2\">2 convives</label><label for=\"cv-4\">3 à 5 convives</label><label for=\"cv-8\">6 convives et plus</label></div></div><div class=\"rv-group\"><p class=\"rv-lbl\">À quel service souhaitez-vous venir ?</p><div class=\"rv-pills\"><label for=\"sv-midi\">Déjeuner</label><label for=\"sv-soir\">Dîner</label></div></div><div class=\"rv-group\"><label class=\"rv-check\" for=\"opt-partage\"><span class=\"rv-box\" aria-hidden=\"true\"></span><span>Nous aimerions demander un plat mijoté ou une grillade à partager au centre</span></label></div><div class=\"rv-memo\" aria-live=\"polite\"><h3>Votre mémo prêt à dire au téléphone</h3><p class=\"rv-line\"><strong class=\"m-c2\">Table pour 2 personnes</strong><strong class=\"m-c4\">Tablée de 3 à 5 personnes</strong><strong class=\"m-c8\">Grande tablée de 6 personnes ou plus</strong><span> — </span><span class=\"m-midi\">pour un déjeuner à Gentilly</span><span class=\"m-soir\">pour un dîner à Gentilly</span>.</p><p class=\"rv-sub m-opt\">À mentionner : envie d'un plat portugais à partager au milieu de la table.</p><p class=\"rv-sub\">Pensez aussi à vérifier l'heure d'arrivée souhaitée et l'accès poussette ou chaise enfant si besoin.</p></div></div><aside class=\"rv-card\" aria-label=\"Emplacements des coordonnées officielles\"><h3>Coordonnées officielles à brancher</h3><p class=\"rv-honest\">Maquette non officielle : aucun numéro, horaire ou numéro de rue fictif n'est affiché ici.</p><div class=\"rv-slot\"><strong>Téléphone de réservation</strong><span>Emplacement prêt pour le numéro officiel du Lieutades</span></div><div class=\"rv-slot\"><strong>Adresse à Gentilly (94250)</strong><span>Rue exacte et accès transports à renseigner par le restaurant</span></div><div class=\"rv-slot\"><strong>Jours et horaires de service</strong><span>Créneaux officiels du midi et du soir à confirmer</span></div><a class=\"btn\" href=\"cuisine-table.html\">Revoir les spécialités avant d'appeler</a></aside></div>",
-     "css": "&{padding:clamp(3.25rem,7vw,6rem) 1.25rem;background:#17110e;color:#f6ede4}& .rv-grid{max-width:72rem;margin:0 auto;display:grid;grid-template-columns:1fr;gap:2rem;align-items:start}& .rv-prep{position:relative;background:#211713;border:1px solid #483226;border-radius:1.25rem;padding:clamp(1.25rem,3vw,2.25rem)}& .rv-prep h2{font-family:var(--titre);font-size:clamp(1.75rem,3.4vw,2.5rem);margin:0 0 .65rem;line-height:1.15;color:#fcf5ee}& .rv-prep>p{margin:0 0 1.5rem;color:#d8c4b2;line-height:1.6}& .rv-in{-webkit-appearance:none;appearance:none;position:absolute;width:1px;height:1px;margin:0;padding:0;border:0;background:transparent;pointer-events:none}& .rv-group{margin-bottom:1.35rem}& .rv-lbl{margin:0 0 .55rem;font-weight:600;color:#f3e4d6;font-size:.98rem}& .rv-pills{display:flex;flex-wrap:wrap;gap:.55rem}& .rv-pills label{padding:.65rem 1rem;border-radius:.75rem;background:#16100d;border:1px solid #4a3326;color:#ead8c7;cursor:pointer;font-weight:500;transition:background-color .2s ease,border-color .2s ease}& .rv-pills label:hover{border-color:#cf834f}& #cv-2:focus-visible~.rv-group label[for=\"cv-2\"],& #cv-4:focus-visible~.rv-group label[for=\"cv-4\"],& #cv-8:focus-visible~.rv-group label[for=\"cv-8\"],& #sv-midi:focus-visible~.rv-group label[for=\"sv-midi\"],& #sv-soir:focus-visible~.rv-group label[for=\"sv-soir\"],& #opt-partage:focus-visible~.rv-group label[for=\"opt-partage\"]{outline:2px solid #f4be91;outline-offset:3px}& #cv-2:checked~.rv-group label[for=\"cv-2\"],& #cv-4:checked~.rv-group label[for=\"cv-4\"],& #cv-8:checked~.rv-group label[for=\"cv-8\"],& #sv-midi:checked~.rv-group label[for=\"sv-midi\"],& #sv-soir:checked~.rv-group label[for=\"sv-soir\"]{background:#c97b47;border-color:#e39a67;color:#19100b;font-weight:600}& .rv-check{display:flex;align-items:flex-start;gap:.75rem;padding:.85rem 1rem;border-radius:.8rem;background:#18110e;border:1px solid #3f2b20;cursor:pointer;line-height:1.45;color:#efe0d2}& .rv-box{width:1.25rem;height:1.25rem;flex-shrink:0;border-radius:.35rem;border:2px solid #c97b47;margin-top:.1rem;position:relative}& #opt-partage:checked~.rv-group .rv-box{background:#c97b47}& .rv-memo{margin-top:1.5rem;padding:1.15rem 1.25rem;border-radius:.95rem;background:#2c1d16;border-left:4px solid #e09460}& .rv-memo h3{margin:0 0 .5rem;font-size:1.05rem;color:#ffd4b0}& .rv-line{margin:0 0 .45rem;font-size:1.05rem;color:#fff8f1;line-height:1.5}& .rv-sub{margin:.35rem 0 0;font-size:.94rem;color:#d8c3b0;line-height:1.5}& .m-c2,& .m-c4,& .m-c8,& .m-midi,& .m-soir,& .m-opt{display:none}& #cv-2:checked~.rv-memo .m-c2,& #cv-4:checked~.rv-memo .m-c4,& #cv-8:checked~.rv-memo .m-c8,& #sv-midi:checked~.rv-memo .m-midi,& #sv-soir:checked~.rv-memo .m-soir{display:inline}& #opt-partage:checked~.rv-memo .m-opt{display:block;color:#f6c49b;font-weight:500}& .rv-card{background:#f3e9dd;color:#20150f;border-radius:1.25rem;padding:clamp(1.35rem,3vw,2.1rem);border:1px solid #dcc7b0}& .rv-card h3{font-family:var(--titre);font-size:1.55rem;margin:0 0 .55rem;color:#1c110b}& .rv-card .rv-honest,& .rv-honest{margin:0 0 1.25rem;font-size:.95rem;line-height:1.55;color:#2b1b12 !important;opacity:1 !important}& .rv-slot{padding:.9rem 1rem;border-radius:.8rem;background:#fffaf3;border:1px dashed #b58d6b;margin-bottom:.85rem;display:flex;flex-direction:column;gap:.2rem}& .rv-slot strong{font-size:.96rem;color:#23160f !important}& .rv-slot span{font-size:.92rem;color:#3d281c !important;line-height:1.45}& .rv-card .btn{margin-top:.65rem;display:inline-block}@media (min-width:52rem){& .rv-grid{grid-template-columns:1.25fr .85fr;gap:2.5rem}}"
+     "html": "<div class=\"rv-grid\"><div class=\"rv-card\"><h2>Informations pratiques</h2><p class=\"rv-honest\">Maquette non officielle. Les coordonnées du Lieutades restent à confirmer.</p><div class=\"rv-slot\"><strong>Téléphone</strong><span>Numéro officiel à confirmer.</span></div><div class=\"rv-slot\"><strong>Adresse à Gentilly</strong><span>Rue et numéro à confirmer.</span></div><div class=\"rv-slot\"><strong>Jours et horaires</strong><span>Horaires d'ouverture et de service à confirmer.</span></div><a class=\"btn\" href=\"cuisine-table.html\">Explorer la cuisine portugaise</a></div><div class=\"rv-prep\"><h2>Préparez votre appel en trois choix</h2><p>Choisissez vos préférences pour composer votre mémo. Aucune demande n'est envoyée au restaurant.</p><input class=\"rv-in\" type=\"radio\" name=\"convives\" id=\"cv-2\" checked><input class=\"rv-in\" type=\"radio\" name=\"convives\" id=\"cv-4\"><input class=\"rv-in\" type=\"radio\" name=\"convives\" id=\"cv-8\"><input class=\"rv-in\" type=\"radio\" name=\"service\" id=\"sv-midi\" checked><input class=\"rv-in\" type=\"radio\" name=\"service\" id=\"sv-soir\"><input class=\"rv-in\" type=\"checkbox\" id=\"opt-partage\"><div class=\"rv-group\" role=\"group\" aria-label=\"Nombre de convives souhaité\"><p class=\"rv-lbl\">Combien serez-vous à table ?</p><div class=\"rv-pills\"><label for=\"cv-2\">2 convives</label><label for=\"cv-4\">3 à 5 convives</label><label for=\"cv-8\">6 convives et plus</label></div></div><div class=\"rv-group\" role=\"group\" aria-label=\"Moment du repas souhaité\"><p class=\"rv-lbl\">Quel moment préférez-vous ?</p><div class=\"rv-pills\"><label for=\"sv-midi\">Déjeuner</label><label for=\"sv-soir\">Dîner</label></div></div><div class=\"rv-group\"><label class=\"rv-check\" for=\"opt-partage\"><span class=\"rv-box\" aria-hidden=\"true\"></span><span>Je souhaite demander s'il existe un plat à partager.</span></label></div><div class=\"rv-memo\" aria-live=\"polite\"><h3>Votre mémo pour l'appel</h3><p class=\"rv-line\">Bonjour, serait-il possible de réserver <strong class=\"m-c2\">pour 2 personnes</strong><strong class=\"m-c4\">pour 3 à 5 personnes</strong><strong class=\"m-c8\">pour 6 personnes ou plus</strong> <span class=\"m-midi\">au déjeuner</span><span class=\"m-soir\">au dîner</span> ?</p><p class=\"rv-sub m-opt\">Proposez-vous un plat à partager ?</p><p class=\"rv-sub\">Précisez la date, l'heure et le nombre exact de convives. Demandez si ce créneau est disponible.</p></div></div></div>",
+     "css": "&{padding:clamp(2rem,6vw,5rem) 1.25rem;background:#17110e;color:#f6ede4}& .rv-grid{max-width:72rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:'infos' 'memo';gap:1.5rem;align-items:start}& .rv-prep{grid-area:memo;min-width:0;position:relative;background:#211713;border:1px solid #483226;border-radius:1.25rem;padding:clamp(1.25rem,3vw,2.25rem)}& .rv-prep h2{font-family:var(--titre);font-size:clamp(1.75rem,3.4vw,2.5rem);margin:0 0 .65rem;line-height:1.15;color:#fcf5ee}& .rv-prep>p{margin:0 0 1.5rem;color:#d8c4b2;line-height:1.6}& .rv-in{-webkit-appearance:none;appearance:none;position:absolute;width:1px;height:1px;margin:0;padding:0;border:0;background:transparent;pointer-events:none}& .rv-group{margin-bottom:1.35rem}& .rv-lbl{margin:0 0 .55rem;font-weight:600;color:#f3e4d6;font-size:.98rem}& .rv-pills{display:flex;flex-wrap:wrap;gap:.55rem}& .rv-pills label{padding:.65rem 1rem;border-radius:.75rem;background:#16100d;border:1px solid #4a3326;color:#ead8c7;cursor:pointer;font-weight:500;transition:background-color .2s ease,border-color .2s ease}& .rv-pills label:hover{border-color:#cf834f}& #cv-2:focus-visible~.rv-group label[for=\"cv-2\"],& #cv-4:focus-visible~.rv-group label[for=\"cv-4\"],& #cv-8:focus-visible~.rv-group label[for=\"cv-8\"],& #sv-midi:focus-visible~.rv-group label[for=\"sv-midi\"],& #sv-soir:focus-visible~.rv-group label[for=\"sv-soir\"],& #opt-partage:focus-visible~.rv-group label[for=\"opt-partage\"]{outline:2px solid #f4be91;outline-offset:3px}& #cv-2:checked~.rv-group label[for=\"cv-2\"],& #cv-4:checked~.rv-group label[for=\"cv-4\"],& #cv-8:checked~.rv-group label[for=\"cv-8\"],& #sv-midi:checked~.rv-group label[for=\"sv-midi\"],& #sv-soir:checked~.rv-group label[for=\"sv-soir\"]{background:#c97b47;border-color:#e39a67;color:#19100b;font-weight:600}& .rv-check{display:flex;align-items:flex-start;gap:.75rem;padding:.85rem 1rem;border-radius:.8rem;background:#18110e;border:1px solid #3f2b20;cursor:pointer;line-height:1.45;color:#efe0d2}& .rv-box{width:1.25rem;height:1.25rem;flex-shrink:0;border-radius:.35rem;border:2px solid #c97b47;margin-top:.1rem;position:relative}& #opt-partage:checked~.rv-group .rv-box{background:#c97b47}& .rv-memo{margin-top:1.5rem;padding:1.15rem 1.25rem;border-radius:.95rem;background:#2c1d16;border-left:4px solid #e09460}& .rv-memo h3{margin:0 0 .5rem;font-size:1.05rem;color:#ffd4b0}& .rv-line{margin:0 0 .45rem;font-size:1.05rem;color:#fff8f1;line-height:1.5}& .rv-sub{margin:.35rem 0 0;font-size:.94rem;color:#d8c3b0;line-height:1.5}& .m-c2,& .m-c4,& .m-c8,& .m-midi,& .m-soir,& .m-opt{display:none}& #cv-2:checked~.rv-memo .m-c2,& #cv-4:checked~.rv-memo .m-c4,& #cv-8:checked~.rv-memo .m-c8,& #sv-midi:checked~.rv-memo .m-midi,& #sv-soir:checked~.rv-memo .m-soir{display:inline}& #opt-partage:checked~.rv-memo .m-opt{display:block;color:#f6c49b;font-weight:500}& .rv-card{grid-area:infos;min-width:0;display:flex;flex-direction:column;align-items:stretch;gap:.85rem;background:#211712;color:#FFF6EB;border-radius:1.25rem;padding:clamp(1.25rem,3vw,2.1rem);border:1px solid #65432f}& .rv-card h2{font-family:var(--titre);font-size:clamp(1.65rem,2.5vw,2rem);line-height:1.15;margin:0;color:#fff6eb}& .rv-card .rv-honest{margin:0 0 .35rem;font-size:1rem;line-height:1.55;color:#FFF6EB!important;background:#211712!important;opacity:1!important}& .rv-slot{padding:.9rem 1rem;border-radius:.8rem;background:#fffaf3;border:1px dashed #b58d6b;margin:0;display:flex;flex-direction:column;gap:.2rem}& .rv-slot strong{font-size:.98rem;color:#23160f!important}& .rv-slot span{font-size:.95rem;color:#3d281c!important;line-height:1.45}& .rv-card .btn{margin-top:.4rem;align-self:flex-start;max-width:100%;white-space:normal;text-align:center}@media (min-width:52rem){& .rv-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);grid-template-areas:'memo infos';gap:2.5rem}}"
     },
     {
      "type": "etapes",
      "ancre": "parcours-appel",
-     "titre": "Trois repères pour réserver simplement",
+     "titre": "Trois repères pour votre demande",
      "elements": [
       {
-       "titre": "Fixez la taille de votre tablée",
-       "texte": "Indiquez le nombre exact d'adultes et d'enfants afin que la salle dresse une table confortable pour faire circuler les plats."
+       "titre": "Comptez les convives",
+       "texte": "Notez le nombre exact d'adultes et d'enfants. Précisez si vous souhaitez être installés ensemble."
       },
       {
-       "titre": "Appelez directement le restaurant",
-       "texte": "Dès que la ligne officielle est renseignée sur le site, un appel court avant ou après le coup de feu permet une réponse immédiate."
+       "titre": "Vérifiez la date et l'heure",
+       "texte": "Demandez si le restaurant ouvre au moment souhaité et s'il accepte les réservations pour ce créneau."
       },
       {
-       "titre": "Signalez vos envies de partage",
-       "texte": "Précisez si vous venez pour un déjeuner rapide ou pour prendre le temps autour d'un mijoté en cuivre et de grillades."
+       "titre": "Faites confirmer votre demande",
+       "texte": "Vérifiez les modalités de réservation et attendez une confirmation du restaurant avant de considérer votre table comme réservée."
       }
      ]
     },
     {
      "type": "scene",
      "ancre": "venir-gentilly",
-     "html": "<div class=\"vg-wrap\"><div class=\"vg-intro\"><h2>Venir à Gentilly selon l'occasion</h2><p>Que vous habitiez à deux rues ou que vous réunissiez des proches du sud parisien, la salle s'adapte au rythme de votre repas.</p></div><div class=\"vg-bands\"><article class=\"vg-band vg-wide\"><h3>Le déjeuner en semaine sans perdre de temps</h3><p>Pour les actifs et voisins de Gentilly, prévenir par téléphone de votre heure d'arrivée aide la salle à préparer votre table dès l'ouverture du service.</p></article><div class=\"vg-pair\"><article class=\"vg-band\"><h3>Les grandes tablées de famille</h3><p>Pour six convives ou davantage, appeler à l'avance facilite le rapprochement des tables et l'organisation des plats servis au centre.</p></article><article class=\"vg-band vg-cork\"><h3>Repères d'accès à compléter</h3><p>Stationnement proche, arrêt de bus ou gare RER la plus directe à Gentilly seront précisés ici avec l'adresse exacte validée par le propriétaire.</p></article></div></div></div>",
+     "html": "<div class=\"vg-wrap\"><div class=\"vg-intro\"><h2>Préparer votre venue à Gentilly</h2><p>Selon l'occasion, quelques questions peuvent vous aider à organiser le repas et le trajet.</p></div><div class=\"vg-bands\"><div class=\"vg-band vg-wide\"><h3>Vous avez une contrainte horaire ?</h3><p>Demandez si un service est prévu le jour choisi. Si vous devez repartir à une heure précise, indiquez-la pour savoir si votre repas est possible dans ce délai.</p></div><div class=\"vg-pair\"><div class=\"vg-band\"><h3>Vous venez en famille ou en groupe ?</h3><p>Demandez si le restaurant peut accueillir votre tablée, réunir les convives et répondre aux besoins des enfants.</p></div><div class=\"vg-band vg-cork\"><h3>Quel trajet prévoir ?</h3><p>L'adresse exacte reste à confirmer. Vérifiez-la avant de choisir votre itinéraire, votre arrêt de transport ou votre stationnement.</p></div></div></div></div>",
      "css": "& { padding: clamp(3.25rem, 6vw, 5.5rem) 1.25rem; background: #efe4d6; color: #20150f; }\n& .vg-wrap { max-width: 70rem; margin: 0 auto; }\n& .vg-intro { max-width: 38rem; margin-bottom: 2rem; }\n& .vg-intro h2 { font-family: var(--titre); font-size: clamp(1.85rem, 3.5vw, 2.7rem); line-height: 1.12; margin: 0 0 0.75rem; color: #1b110b; }\n& .vg-intro p { margin: 0; font-size: 1.05rem; line-height: 1.6; color: #523b2d; }\n& .vg-bands { display: grid; grid-template-columns: 1fr; gap: 1.15rem; }\n& .vg-pair { display: grid; grid-template-columns: 1fr; gap: 1.15rem; }\n& .vg-band { background: #fbf6ef; border: 1px solid #d9c3ab; border-radius: 1.1rem; padding: 1.4rem 1.5rem; }\n& .vg-wide { border-left: 6px solid #b86935; }\n& .vg-cork { background: #231813; color: #f6ede4; border-color: #4a3326; }\n& .vg-band h3 { font-family: var(--titre); font-size: 1.35rem; margin: 0 0 0.55rem; color: inherit; }\n& .vg-band p { margin: 0; line-height: 1.6; color: #4f392c; font-size: 1rem; }\n& .vg-cork p { color: #d9c5b2; }\n@media (min-width: 52rem) { & .vg-pair { grid-template-columns: 1.2fr 0.8fr; gap: 1.35rem; } }"
     },
     {
      "type": "questions",
      "ancre": "questions-venue",
-     "titre": "Questions pratiques avant d'appeler",
+     "titre": "Questions pratiques avant votre visite",
      "elements": [
       {
-       "question": "Pourquoi le numéro de téléphone et les horaires ne figurent-ils pas encore ?",
-       "reponse": "Ce site est une maquette de présentation non officielle réalisée pour Le Lieutades à Gentilly. Les emplacements sont prêts à recevoir le vrai numéro, l'adresse exacte et les horaires validés, sans aucune donnée inventée."
+       "question": "Pourquoi les coordonnées ne sont-elles pas affichées ?",
+       "reponse": "Cette maquette non officielle ne dispose pas du numéro, de l'adresse exacte ni des horaires confirmés par le restaurant."
       },
       {
-       "question": "À partir de combien de personnes vaut-il mieux réserver à l'avance ?",
-       "reponse": "Dès deux convives le soir ou en fin de semaine, et systématiquement à partir de cinq ou six personnes pour permettre à la salle de dresser une grande table conviviale."
+       "question": "Faut-il réserver à l'avance pour un groupe ?",
+       "reponse": "Demandez au restaurant s'il accueille les groupes de votre taille et quel délai prévoir pour votre demande."
       },
       {
-       "question": "Peut-on réserver par formulaire ou uniquement par téléphone ?",
-       "reponse": "La maison privilégie le contact téléphonique direct afin de confirmer aussitôt la disponibilité de la salle sans attente de courriel."
+       "question": "Comment savoir si ma réservation est confirmée ?",
+       "reponse": "Le mémo ne réserve aucune table. Vérifiez auprès du restaurant les moyens de réservation acceptés et la manière dont il confirme votre demande."
       },
       {
        "question": "Que préciser si l'on vient avec de jeunes enfants ?",
-       "reponse": "Mentionnez simplement le besoin d'une chaise haute ou d'une place pour une poussette lors de votre appel afin que la table choisie offre un passage dégagé."
+       "reponse": "Indiquez le nombre d'enfants et demandez si une chaise haute ou une place pour la poussette est disponible."
       }
      ]
     },
@@ -381,13 +381,14 @@
   "images/huile-pain.svg (853 x 1280) : olive-oil, bread, garlic, rosemary, basil, slice, seeded-bread, rustic, mediterranean, vegan, vegetarian, appetizer, ingredient, bottle, wooden-table, outdoor, fresh, herb, gourmet, still-life [banque Pixabay : DanielaElenaTentis (Pixabay)]",
   "images/poisson-grille.svg (1280 x 853) : sardine, fish, seafood, grilled, lemon, plate, metal, rustic, appetizer, meal, mediterranean, cuisine, healthy, nutrition, omega-three, parsley, serving, traditional, tasty, dinner [banque Pixabay : DanielaElenaTentis (Pixabay)]",
   "images/douceur-cannelle.svg (1280 x 960) : portuguese egg tart, egg tart, custard tart, pastel-de-nata, pastry, dessert, bakery, baked, custard, flaky, golden, crispy, sweet, snack, traditional, macau, portuguese, tart, closeup, display [banque Pixabay : cegoh (Pixabay)]",
-  "images/verres-soir.svg (870 x 1280) : wine, wine-bottle, wineglass, glassware, stemware, red-wine, alcohol, beverage, drink, still-life, dark, moody, elegant, bar, restaurant, reflection, transparent, goblet, copy-space, black-background [banque Pixabay : Quadronet_Webdesign (Pixabay)]"
+  "images/verres-soir.svg (870 x 1280) : wine, wine-bottle, wineglass, glassware, stemware, red-wine, alcohol, beverage, drink, still-life, dark, moody, elegant, bar, restaurant, reflection, transparent, goblet, copy-space, black-background [banque Pixabay : Quadronet_Webdesign (Pixabay)]",
+  "images/sardines-braise.svg (1280 x 698) : man, beard, grilling, fish, sardine, barbecue, charcoal, grill, seafood, cooking, smoke, harbor, boat, sea, sunset, coastal, lemon, olive-oil, apron, outdoor [banque Pixabay : tehzeebkazmii (Pixabay)]"
  ],
  "articles": [],
  "pieces": {},
  "pages": {
-  "index.html": "d54be337606ec4dd",
-  "cuisine-table.html": "bb8eee325f2184a7",
-  "reserver.html": "356b66e8a8b6eed4"
+  "index.html": "6f4cfac71e2e660a",
+  "cuisine-table.html": "b964f933b33bc428",
+  "reserver.html": "a518f8323911c9d2"
  }
 }
